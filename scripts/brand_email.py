@@ -33,9 +33,10 @@ ENGAGEMENT_SLOTS = {
     "postal_address": "{{postal_address}}",
 }
 CMS_SHELL = "src/email/brand-email-shell.ts"
-# The CMS fills the title and content itself before writing the email to Listmonk. Listmonk reads
-# every double brace as its own template syntax, so the shell carries none: the confirmations are
-# never refusable (no unsubscribe link) and the postal address is printed from the source's default.
+# The CMS fills the title and content itself by string replacement and sends the email through SES.
+# Nothing renders it after that, so a double brace would reach the reader as text; the shell carries
+# none: the confirmations are never refusable (no unsubscribe link) and the postal address is printed
+# from the source's default.
 # The shell is a TypeScript module because the CMS's production image holds only the compiled
 # server, so an .html file beside the code would not be there to read.
 CMS_SLOTS = {"lang": "en", "title": "[[TITLE]]", "show_unsubscribe": False}
@@ -107,10 +108,10 @@ def engagement_copies(src: dict[str, str]) -> dict[str, str]:
 
 
 def cms_copies(src: dict[str, str]) -> dict[str, str]:
-    """The CMS fills its shell by string replacement and Listmonk then renders it, so the shell holds no double braces."""
+    """The CMS fills its shell by string replacement and nothing renders it after, so the shell holds no template syntax."""
     html = _render_shell(_env(src), CMS_SLOTS, ("[[TITLE]]",))
     if "{{" in html or "{%" in html:
-        raise SystemExit("the CMS shell would carry template syntax into Listmonk")
+        raise SystemExit("the CMS shell would carry template syntax into the sent email")
     literal = html.replace("\\", "\\\\").replace("`", "\\`").replace("${", "\\${")
     module = f"// {generated_note('_brand_email_base.html')}\nexport const BRAND_EMAIL_SHELL = `{literal}`;\n"
     return {CMS_SHELL: module}

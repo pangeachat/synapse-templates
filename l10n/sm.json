@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Igoa fa'aoga le aoga, fa'amolemole fa'aaoga na'o {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "mata'itusi laiti, numera, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "E le avanoa le {{ username }}, fa'amolemole filifili se isi.",
+    "accountDetails.errorNameRefused": "E lē faʻatagaina e le faamama otometi lenei igoa faʻaigoa. Faʻamolemole filifili se isi igoa faʻaigoa. Afai e te manatu o se mea sese lenei, taʻu i lau faiaʻoga.",
     "redirectConfirm.title": "Fa'aauau i lau teugatupe",
     "redirectConfirm.heading": "Fa'aauau i lau teugatupe",
     "redirectConfirm.trust": "O le fa'aauauina o le a tu'uina atu ai le avanoa i le <strong>{{ display_url }}</strong> i lau teugatupe.",

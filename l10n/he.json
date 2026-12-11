@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "שם משתמש לא חוקי, אנא השתמש רק ב-{{ allowed_characters }}",
     "accountDetails.allowedCharacters": "אותיות קטנות, ספרות, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} אינו זמין, אנא בחר אחר.",
+    "accountDetails.errorNameRefused": "מסנן אוטומטי אינו מאפשר שם משתמש זה. אנא בחר שם משתמש אחר. אם לדעתך זו טעות, ספר למורה שלך.",
     "redirectConfirm.title": "המשך לחשבונך",
     "redirectConfirm.heading": "המשך לחשבונך",
     "redirectConfirm.trust": "המשך יאפשר ל-<strong>{{ display_url }}</strong> גישה לחשבונך.",

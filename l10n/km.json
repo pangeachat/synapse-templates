@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ឈ្មោះអ្នកប្រើប្រាស់មិនត្រឹមត្រូវ សូមប្រើតែ {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "អក្សរតូច លេខ . _ - / =",
     "accountDetails.errorNotAvailable": "{{ username }} មិនអាចប្រើបានទេ សូមជ្រើសរើសឈ្មោះផ្សេង។",
+    "accountDetails.errorNameRefused": "តម្រងស្វ័យប្រវត្តិមិនអនុញ្ញាតឈ្មោះអ្នកប្រើនេះទេ។ សូមជ្រើសរើសឈ្មោះអ្នកប្រើផ្សេង។ ប្រសិនបើអ្នកគិតថានេះជាកំហុស សូមប្រាប់គ្រូរបស់អ្នក។",
     "redirectConfirm.title": "បន្តទៅគណនីរបស់អ្នក",
     "redirectConfirm.heading": "បន្តទៅគណនីរបស់អ្នក",
     "redirectConfirm.trust": "ការបន្តនឹងផ្តល់សិទ្ធិចូលប្រើគណនីរបស់អ្នកដល់ <strong>{{ display_url }}</strong>។",

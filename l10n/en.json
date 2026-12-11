@@ -11,6 +11,7 @@
     "accountDetails.errorInvalidCharacters": "Invalid username, please only use {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "lowercase letters, digits, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} is not available, please choose another.",
+    "accountDetails.errorNameRefused": "An automatic filter does not allow this username. Please choose another username. If you think this is a mistake, tell your teacher.",
     "redirectConfirm.title": "Continue to your account",
     "redirectConfirm.heading": "Continue to your account",
     "redirectConfirm.trust": "Continuing will grant <strong>{{ display_url }}</strong> access to your account.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Érvénytelen felhasználónév, kérjük, csak a következőket használja: {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "kisbetűk, számjegyek, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} nem elérhető, kérjük, válasszon másikat.",
+    "accountDetails.errorNameRefused": "Egy automatikus szűrő nem engedélyezi ezt a felhasználónevet. Kérjük, válasszon másik felhasználónevet. Ha úgy gondolja, hogy ez hiba, jelezze tanárának.",
     "redirectConfirm.title": "Tovább a fiókjához",
     "redirectConfirm.heading": "Tovább a fiókjához",
     "redirectConfirm.trust": "A folytatással a <strong>{{ display_url }}</strong> hozzáférést kap a fiókjához.",

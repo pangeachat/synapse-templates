@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Tên người dùng không hợp lệ, vui lòng chỉ sử dụng {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "chữ thường, chữ số, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} không khả dụng, vui lòng chọn tên khác.",
+    "accountDetails.errorNameRefused": "Bộ lọc tự động không cho phép tên người dùng này. Vui lòng chọn tên người dùng khác. Nếu bạn cho rằng đây là lỗi, hãy báo cho giáo viên của bạn.",
     "redirectConfirm.title": "Tiếp tục đến tài khoản của bạn",
     "redirectConfirm.heading": "Tiếp tục đến tài khoản của bạn",
     "redirectConfirm.trust": "Tiếp tục sẽ cấp quyền truy cập tài khoản của bạn cho <strong>{{ display_url }}</strong>.",

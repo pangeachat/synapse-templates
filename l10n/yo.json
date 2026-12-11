@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Orukọ olumulo ti ko tọ, jọwọ lo {{ allowed_characters }} nikan",
     "accountDetails.allowedCharacters": "awọn lẹta kekere, awọn nọmba, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ko si, jọwọ yan omiran.",
+    "accountDetails.errorNameRefused": "Àlàyé àṣàyàn kò gbà orúkọ olùmúlò yìí. Jọ̀wọ́, yan orúkọ olùmúlò mìíràn. Tí o bá rò pé àṣìṣe ni, sọ fún olùkọ́ rẹ.",
     "redirectConfirm.title": "Tẹsiwaju si akọọlẹ rẹ",
     "redirectConfirm.heading": "Tẹsiwaju si akọọlẹ rẹ",
     "redirectConfirm.trust": "Tẹsiwaju yoo fun <strong>{{ display_url }}</strong> ni iwọle si akọọlẹ rẹ.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "אומגילטיקער באַניצער נאָמען, ביטע ניצט נאָר {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "קליינע אותיות, ציפֿערן, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} איז נישט פֿאַראַן, ביטע קלויבט אַן אַנדערן.",
+    "accountDetails.errorNameRefused": "אַן אױטאָמאַטישער פֿילטער לאָזט ניט צו דעם באַניצער־נאָמען. ביטע קלױבט אױס אַן אַנדער באַניצער־נאָמען. אױב איר מײנט אַז דאָס איז אַ טעות, זאָגט אײַער לערער.",
     "redirectConfirm.title": "פֿאָרזעצן צו דיין קאָנטע",
     "redirectConfirm.heading": "פֿאָרזעצן צו דיין קאָנטע",
     "redirectConfirm.trust": "פֿאָרזעצן וועט געבן <strong>{{ display_url }}</strong> צוטריט צו דיין קאָנטע.",

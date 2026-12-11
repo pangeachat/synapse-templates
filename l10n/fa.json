@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "نام کاربری نامعتبر است، لطفاً فقط از {{ allowed_characters }} استفاده کنید",
     "accountDetails.allowedCharacters": "حروف کوچک، ارقام، ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} در دسترس نیست، لطفاً نام دیگری انتخاب کنید.",
+    "accountDetails.errorNameRefused": "یک فیلتر خودکار این نام کاربری را مجاز نمی‌داند. لطفاً نام کاربری دیگری انتخاب کنید. اگر فکر می‌کنید این یک اشتباه است، به معلم خود اطلاع دهید.",
     "redirectConfirm.title": "ادامه به حساب کاربری شما",
     "redirectConfirm.heading": "ادامه به حساب کاربری شما",
     "redirectConfirm.trust": "با ادامه دادن، به <strong>{{ display_url }}</strong> اجازه دسترسی به حساب کاربری خود را می‌دهید.",

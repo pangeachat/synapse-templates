@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ainm-cleachdaiche mì-dhligheach, feuch nach cleachd thu ach {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "litrichean beaga, àireamhan, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "Chan eil {{ username }} ri fhaighinn, feuch an tagh thu fear eile.",
+    "accountDetails.errorNameRefused": "Chan eil sìoltachan fèin-obrachail a' ceadachadh an ainm-cleachdaiche seo. Tagh ainm-cleachdaiche eile, mas e do thoil e. Ma tha thu a' smaoineachadh gur e mearachd a tha seo, innis don tidsear agad.",
     "redirectConfirm.title": "Lean air adhart chun chunntas agad",
     "redirectConfirm.heading": "Lean air adhart chun chunntas agad",
     "redirectConfirm.trust": "Le bhith a' leantainn air adhart bheir sin cothrom do <strong>{{ display_url }}</strong> air a' chunntas agad.",

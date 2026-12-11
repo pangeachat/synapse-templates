@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ogiltigt användarnamn, använd endast {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "gemener, siffror, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} är inte tillgängligt, välj ett annat.",
+    "accountDetails.errorNameRefused": "Ett automatiskt filter tillåter inte detta användarnamn. Välj ett annat användarnamn. Om du tror att detta är ett misstag, berätta det för din lärare.",
     "redirectConfirm.title": "Fortsätt till ditt konto",
     "redirectConfirm.heading": "Fortsätt till ditt konto",
     "redirectConfirm.trust": "Genom att fortsätta ger du <strong>{{ display_url }}</strong> åtkomst till ditt konto.",

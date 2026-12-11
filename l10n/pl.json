@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nieprawidłowa nazwa użytkownika, użyj tylko {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "małych liter, cyfr, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} jest niedostępna, wybierz inną.",
+    "accountDetails.errorNameRefused": "Automatyczny filtr nie zezwala na tę nazwę użytkownika. Wybierz inną nazwę użytkownika. Jeśli uważasz, że to błąd, powiadom swojego nauczyciela.",
     "redirectConfirm.title": "Przejdź do swojego konta",
     "redirectConfirm.heading": "Przejdź do swojego konta",
     "redirectConfirm.trust": "Kontynuowanie spowoduje przyznanie dostępu do Twojego konta <strong>{{ display_url }}</strong>.",

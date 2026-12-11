@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nom d'usuari no vàlid, si us plau, utilitza només {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "lletres minúscules, dígits, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} no està disponible, si us plau, tria'n un altre.",
+    "accountDetails.errorNameRefused": "Un filtre automàtic no permet aquest nom d'usuari. Si us plau, tria un altre nom d'usuari. Si creus que és un error, digues-ho al teu professor.",
     "redirectConfirm.title": "Continua al teu compte",
     "redirectConfirm.heading": "Continua al teu compte",
     "redirectConfirm.trust": "En continuar, es concedirà a <strong>{{ display_url }}</strong> accés al teu compte.",

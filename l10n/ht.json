@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Non itilizatè pa valab, tanpri itilize sèlman {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "lèt miniskil, chif, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} pa disponib, tanpri chwazi yon lòt.",
+    "accountDetails.errorNameRefused": "Yon filtè otomatik pa pèmèt non itilizatè sa a. Tanpri chwazi yon lòt non itilizatè. Si ou panse sa a se yon erè, di pwofesè ou.",
     "redirectConfirm.title": "Kontinye nan kont ou",
     "redirectConfirm.heading": "Kontinye nan kont ou",
     "redirectConfirm.trust": "Kontinye ap bay <strong>{{ display_url }}</strong> aksè nan kont ou.",

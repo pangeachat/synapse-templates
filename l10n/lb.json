@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ongëltege Benotzernumm, benotzt w.e.g. nëmmen {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "kleng Buschtawen, Zifferen, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ass net disponibel, wielt w.e.g. en aneren.",
+    "accountDetails.errorNameRefused": "En automatesche Filter erlaabt dësen Benotzernumm net. Wielt w.e.g. en aneren Benotzernumm. Wann Dir mengt, dat wier e Feeler, sot Ärem Enseignant Bescheed.",
     "redirectConfirm.title": "Weider op Äre Kont",
     "redirectConfirm.heading": "Weider op Äre Kont",
     "redirectConfirm.trust": "Weidergoen gëtt <strong>{{ display_url }}</strong> Zougang zu Ärem Kont.",

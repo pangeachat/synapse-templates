@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "He ingoa kaiwhakamahi hē, tēnā whakamahia anake {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "ngā pūriki, ngā mati, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "Kāore a {{ username }} i te wātea, tēnā kōwhiria tētahi atu.",
+    "accountDetails.errorNameRefused": "Kāore tēnei ingoa kaiwhakamahi e whakaaetia e te tātari aunoa. Tēnā kōwhiria tētahi atu ingoa kaiwhakamahi. Ki te whakaaro koe he hapa tēnei, kōrero atu ki tō kaiako.",
     "redirectConfirm.title": "Haere tonu ki tō pūkete",
     "redirectConfirm.heading": "Haere tonu ki tō pūkete",
     "redirectConfirm.trust": "Mā te haere tonu ka tukuna he urunga ki tō pūkete ki <strong>{{ display_url }}</strong>.",

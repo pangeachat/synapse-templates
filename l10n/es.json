@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nombre de usuario no válido, por favor usa solo {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "letras minúsculas, dígitos, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} no está disponible, por favor elige otro.",
+    "accountDetails.errorNameRefused": "Un filtro automático no permite este nombre de usuario. Por favor, elige otro nombre de usuario. Si crees que es un error, díselo a tu profesor.",
     "redirectConfirm.title": "Continuar a tu cuenta",
     "redirectConfirm.heading": "Continuar a tu cuenta",
     "redirectConfirm.trust": "Al continuar, se le otorgará a <strong>{{ display_url }}</strong> acceso a tu cuenta.",

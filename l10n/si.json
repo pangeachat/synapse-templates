@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "වලංගු නොවන පරිශීලක නාමය, කරුණාකර {{ allowed_characters }} පමණක් භාවිතා කරන්න",
     "accountDetails.allowedCharacters": "කුඩා අකුරු, ඉලක්කම්, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ලබා ගත නොහැක, කරුණාකර වෙනත් එකක් තෝරන්න.",
+    "accountDetails.errorNameRefused": "ස්වයංක්‍රීය පෙරහනක් මෙම පරිශීලක නාමයට ඉඩ නොදේ. කරුණාකර වෙනත් පරිශීලක නාමයක් තෝරන්න. මෙය වැරදීමක් යැයි ඔබ සිතන්නේ නම්, ඔබේ ගුරුවරයාට කියන්න.",
     "redirectConfirm.title": "ඔබගේ ගිණුමට ඉදිරියට යන්න",
     "redirectConfirm.heading": "ඔබගේ ගිණුමට ඉදිරියට යන්න",
     "redirectConfirm.trust": "ඉදිරියට යාමෙන් <strong>{{ display_url }}</strong> හට ඔබගේ ගිණුමට ප්‍රවේශ වීමට අවසර ලැබේ.",

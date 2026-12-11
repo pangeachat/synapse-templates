@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Недійсне ім'я користувача, будь ласка, використовуйте лише {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "малі літери, цифри, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} недоступне, будь ласка, виберіть інше.",
+    "accountDetails.errorNameRefused": "Автоматичний фільтр не дозволяє використовувати це ім'я користувача. Будь ласка, оберіть інше ім'я користувача. Якщо ви вважаєте, що це помилка, повідомте свого вчителя.",
     "redirectConfirm.title": "Продовжити до вашого облікового запису",
     "redirectConfirm.heading": "Продовжити до вашого облікового запису",
     "redirectConfirm.trust": "Продовження надасть <strong>{{ display_url }}</strong> доступ до вашого облікового запису.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ongeldige gebruikersnaam, gebruik alleen {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "kleine letters, cijfers, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} is niet beschikbaar, kies een andere.",
+    "accountDetails.errorNameRefused": "Een automatisch filter staat deze gebruikersnaam niet toe. Kies een andere gebruikersnaam. Als je denkt dat dit een fout is, vertel het dan aan je docent.",
     "redirectConfirm.title": "Ga verder naar je account",
     "redirectConfirm.heading": "Ga verder naar je account",
     "redirectConfirm.trust": "Doorgaan geeft <strong>{{ display_url }}</strong> toegang tot je account.",

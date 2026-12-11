@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nevažeće korisničko ime, molimo koristite samo {{ allowed_characters }}.",
     "accountDetails.allowedCharacters": "mala slova, znamenke, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} nije dostupno, molimo odaberite drugo.",
+    "accountDetails.errorNameRefused": "Automatski filtar ne dopušta ovo korisničko ime. Odaberite drugo korisničko ime. Ako mislite da je ovo pogreška, recite svom učitelju.",
     "redirectConfirm.title": "Nastavite na svoj račun",
     "redirectConfirm.heading": "Nastavite na svoj račun",
     "redirectConfirm.trust": "Nastavkom ćete dati <strong>{{ display_url }}</strong> pristup vašem računu.",

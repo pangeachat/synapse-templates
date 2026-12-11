@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "အသုံးပြုသူအမည် မမှန်ကန်ပါ။ ကျေးဇူးပြု၍ {{ allowed_characters }} ကိုသာ အသုံးပြုပါ။",
     "accountDetails.allowedCharacters": "အက္ခရာအသေးများ၊ ဂဏန်းများ၊ ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ကို မရနိုင်ပါ။ ကျေးဇူးပြု၍ အခြားတစ်ခုကို ရွေးချယ်ပါ။",
+    "accountDetails.errorNameRefused": "အလိုအလျောက် စစ်ထုတ်မှုက ဤအသုံးပြုသူအမည်ကို ခွင့်မပြုပါ။ အခြားအသုံးပြုသူအမည်တစ်ခုကို ရွေးချယ်ပါ။ အကယ်၍ ၎င်းသည် အမှားတစ်ခုဟု ထင်ပါက သင့်ဆရာအား ပြောပြပါ။",
     "redirectConfirm.title": "သင့်အကောင့်သို့ ဆက်သွားရန်",
     "redirectConfirm.heading": "သင့်အကောင့်သို့ ဆက်သွားရန်",
     "redirectConfirm.trust": "ဆက်လုပ်ခြင်းဖြင့် <strong>{{ display_url }}</strong> သည် သင့်အကောင့်ကို ဝင်ရောက်ခွင့်ရရှိမည်ဖြစ်သည်။",

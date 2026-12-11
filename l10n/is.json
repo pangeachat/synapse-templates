@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ógilt notandanafn, vinsamlegast notaðu aðeins {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "lágstafi, tölustafi, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} er ekki laust, vinsamlegast veldu annað.",
+    "accountDetails.errorNameRefused": "Sjálfvirk sía leyfir ekki þetta notandanafn. Vinsamlegast veldu annað notandanafn. Ef þú telur þetta vera mistök, segðu kennaranum þínum frá því.",
     "redirectConfirm.title": "Halda áfram á aðganginn þinn",
     "redirectConfirm.heading": "Halda áfram á aðganginn þinn",
     "redirectConfirm.trust": "Með því að halda áfram veitir þú <strong>{{ display_url }}</strong> aðgang að aðganginum þínum.",

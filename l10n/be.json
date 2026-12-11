@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Няправільнае імя карыстальніка, калі ласка, выкарыстоўвайце толькі {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "малыя літары, лічбы, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} недаступны, калі ласка, выберыце іншы.",
+    "accountDetails.errorNameRefused": "Аўтаматычны фільтр не дазваляе выкарыстоўваць гэтае імя карыстальніка. Калі ласка, абярыце іншае імя карыстальніка. Калі вы лічыце, што гэта памылка, паведаміце свайму настаўніку.",
     "redirectConfirm.title": "Працягнуць да вашага ўліковага запісу",
     "redirectConfirm.heading": "Працягнуць да вашага ўліковага запісу",
     "redirectConfirm.trust": "Працягваючы, вы дасце <strong>{{ display_url }}</strong> доступ да вашага ўліковага запісу.",

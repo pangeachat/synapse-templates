@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Geçersiz kullanıcı adı, lütfen yalnızca {{ allowed_characters }} kullanın",
     "accountDetails.allowedCharacters": "küçük harfler, rakamlar, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} uygun değil, lütfen başka bir tane seçin.",
+    "accountDetails.errorNameRefused": "Otomatik bir filtre bu kullanıcı adına izin vermiyor. Lütfen başka bir kullanıcı adı seçin. Bunun bir hata olduğunu düşünüyorsanız öğretmeninize bildirin.",
     "redirectConfirm.title": "Hesabınıza devam edin",
     "redirectConfirm.heading": "Hesabınıza devam edin",
     "redirectConfirm.trust": "Devam etmek, <strong>{{ display_url }}</strong> adresine hesabınıza erişim izni verecektir.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Anaram-pikambana tsy mety, azafady ampiasao fotsiny ny {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "litera kely, isa, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "Tsy misy ny {{ username }}, mba mifidiana hafa azafady.",
+    "accountDetails.errorNameRefused": "Tsy mahazo an'io solonanarana io ny sivana mandeha ho azy. Mifidiana solonanarana hafa azafady. Raha heverinao fa fahadisoana ity dia lazao amin'ny mpampianatra anao.",
     "redirectConfirm.title": "Tohizo mankany amin'ny kaontinao",
     "redirectConfirm.heading": "Tohizo mankany amin'ny kaontinao",
     "redirectConfirm.trust": "Ny fanohizana dia hanome alalana an'i <strong>{{ display_url }}</strong> hiditra amin'ny kaontinao.",

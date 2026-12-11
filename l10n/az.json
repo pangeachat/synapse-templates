@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Yanlış istifadəçi adı, zəhmət olmasa, yalnız {{ allowed_characters }} istifadə edin",
     "accountDetails.allowedCharacters": "kiçik hərflər, rəqəmlər, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} mövcud deyil, zəhmət olmasa, başqa birini seçin.",
+    "accountDetails.errorNameRefused": "Avtomatik filtr bu istifadəçi adına icazə vermir. Zəhmət olmasa başqa istifadəçi adı seçin. Bunun səhv olduğunu düşünürsünüzsə, müəlliminizə bildirin.",
     "redirectConfirm.title": "Hesabınıza davam edin",
     "redirectConfirm.heading": "Hesabınıza davam edin",
     "redirectConfirm.trust": "Davam etmək <strong>{{ display_url }}</strong>-a hesabınıza giriş icazəsi verəcək.",

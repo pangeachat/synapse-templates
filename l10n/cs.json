@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Neplatné uživatelské jméno, použijte prosím pouze {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "malá písmena, číslice, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} není k dispozici, zvolte prosím jiné.",
+    "accountDetails.errorNameRefused": "Automatický filtr toto uživatelské jméno nepovoluje. Zvolte prosím jiné uživatelské jméno. Pokud si myslíte, že se jedná o chybu, řekněte to svému učiteli.",
     "redirectConfirm.title": "Pokračujte ke svému účtu",
     "redirectConfirm.heading": "Pokračujte ke svému účtu",
     "redirectConfirm.trust": "Pokračováním udělíte <strong>{{ display_url }}</strong> přístup k vašemu účtu.",

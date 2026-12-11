@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Dili balido nga username, palihug gamita lang ang {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "gagmay nga letra, numero, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "Ang {{ username }} dili available, palihug pagpili og lain.",
+    "accountDetails.errorNameRefused": "Dili gitugot sa automatic filter kining username. Palihug pagpili og laing username. Kung sa imong hunahuna sayop kini, sultihi ang imong magtutudlo.",
     "redirectConfirm.title": "Padayon sa imong account",
     "redirectConfirm.heading": "Padayon sa imong account",
     "redirectConfirm.trust": "Ang pagpadayon maghatag sa <strong>{{ display_url }}</strong> og access sa imong account.",

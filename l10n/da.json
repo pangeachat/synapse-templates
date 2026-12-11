@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ugyldigt brugernavn, brug venligst kun {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "små bogstaver, cifre, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} er ikke ledigt, vælg venligst et andet.",
+    "accountDetails.errorNameRefused": "Et automatisk filter tillader ikke dette brugernavn. Vælg venligst et andet brugernavn. Hvis du mener, at dette er en fejl, bedes du kontakte din lærer.",
     "redirectConfirm.title": "Fortsæt til din konto",
     "redirectConfirm.heading": "Fortsæt til din konto",
     "redirectConfirm.trust": "Ved at fortsætte giver du <strong>{{ display_url }}</strong> adgang til din konto.",

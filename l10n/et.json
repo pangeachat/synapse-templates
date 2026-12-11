@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Sobimatu kasutajanimi, palun kasuta ainult {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "väiketähed, numbrid, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ei ole saadaval, palun vali teine.",
+    "accountDetails.errorNameRefused": "Automaatne filter ei luba seda kasutajanime. Palun vali teine kasutajanimi. Kui arvad, et tegemist on veaga, teata sellest oma õpetajale.",
     "redirectConfirm.title": "Jätka oma kontole",
     "redirectConfirm.heading": "Jätka oma kontole",
     "redirectConfirm.trust": "Jätkamine annab <strong>{{ display_url }}</strong>-le juurdepääsu sinu kontole.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ongeldige gebruikersnaam, gebruik asseblief slegs {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "kleinletters, syfers, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} is nie beskikbaar nie, kies asseblief 'n ander een.",
+    "accountDetails.errorNameRefused": "’n Outomatiese filter laat nie hierdie gebruikersnaam toe nie. Kies asseblief ’n ander gebruikersnaam. As jy dink dit is ’n fout, sê vir jou onderwyser.",
     "redirectConfirm.title": "Gaan voort na jou rekening",
     "redirectConfirm.heading": "Gaan voort na jou rekening",
     "redirectConfirm.trust": "Deur voort te gaan, sal <strong>{{ display_url }}</strong> toegang tot jou rekening verleen.",

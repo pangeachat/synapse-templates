@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Yuza nem nɔ korekt, plis yuz ɔnli {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "smɔl leta, nɔmba, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} nɔ de avulibul, plis pik ɔda wan.",
+    "accountDetails.errorNameRefused": "Wan automatic filter nɔ alaw dis yuzanem. Duya pik ɔda yuzanem. If yu tink dis na mistek, tɛl yu ticha.",
     "redirectConfirm.title": "Kɔntinyu to yu akount",
     "redirectConfirm.heading": "Kɔntinyu to yu akount",
     "redirectConfirm.trust": "If yu kɔntinyu, <strong>{{ display_url }}</strong> go gɛt akses to yu akount.",

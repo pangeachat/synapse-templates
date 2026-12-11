@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nama pengguna tidak valid, harap hanya gunakan {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "huruf kecil, angka, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} tidak tersedia, harap pilih yang lain.",
+    "accountDetails.errorNameRefused": "Filter otomatis tidak mengizinkan nama pengguna ini. Harap pilih nama pengguna lain. Jika Anda merasa ini adalah kesalahan, beritahu guru Anda.",
     "redirectConfirm.title": "Lanjutkan ke akun Anda",
     "redirectConfirm.heading": "Lanjutkan ke akun Anda",
     "redirectConfirm.trust": "Melanjutkan akan memberikan akses <strong>{{ display_url }}</strong> ke akun Anda.",

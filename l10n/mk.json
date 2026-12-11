@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Невалидно корисничко име, ве молиме користете само {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "мали букви, цифри, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} не е достапно, ве молиме изберете друго.",
+    "accountDetails.errorNameRefused": "Автоматски филтер не го дозволува ова корисничко име. Ве молиме изберете друго корисничко име. Ако мислите дека ова е грешка, кажете му на вашиот наставник.",
     "redirectConfirm.title": "Продолжете до вашата сметка",
     "redirectConfirm.heading": "Продолжете до вашата сметка",
     "redirectConfirm.trust": "Продолжувањето ќе му овозможи на <strong>{{ display_url }}</strong> пристап до вашата сметка.",

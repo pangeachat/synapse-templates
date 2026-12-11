@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nama pengguna tidak sah, sila gunakan hanya {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "huruf kecil, digit, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} tidak tersedia, sila pilih yang lain.",
+    "accountDetails.errorNameRefused": "Penapis automatik tidak membenarkan nama pengguna ini. Sila pilih nama pengguna lain. Jika anda rasa ini adalah kesilapan, beritahu guru anda.",
     "redirectConfirm.title": "Teruskan ke akaun anda",
     "redirectConfirm.heading": "Teruskan ke akaun anda",
     "redirectConfirm.trust": "Meneruskan akan memberikan akses <strong>{{ display_url }}</strong> ke akaun anda.",

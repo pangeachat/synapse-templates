@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Անվավեր օգտանուն, խնդրում ենք օգտագործել միայն {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "փոքրատառեր, թվանշաններ, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }}-ը հասանելի չէ, խնդրում ենք ընտրել այլ օգտանուն։",
+    "accountDetails.errorNameRefused": "Ավտոմատ զտիչը թույլ չի տալիս այս օգտանունը։ Խնդրում ենք ընտրել այլ օգտանուն։ Եթե կարծում եք, որ սա սխալ է, տեղեկացրեք Ձեր ուսուցչին։",
     "redirectConfirm.title": "Շարունակել Ձեր հաշիվը",
     "redirectConfirm.heading": "Շարունակել Ձեր հաշիվը",
     "redirectConfirm.trust": "Շարունակելը <strong>{{ display_url }}</strong>-ին թույլ կտա մուտք գործել Ձեր հաշիվ։",

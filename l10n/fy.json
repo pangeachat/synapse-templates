@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Unjildige brûkersnamme, brûk asjebleaft allinich {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "lêste letters, sifers, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} is net beskikber, kies asjebleaft in oare.",
+    "accountDetails.errorNameRefused": "In automatysk filter lit dizze brûkersnamme net ta. Kies asjebleaft in oare brûkersnamme. As jo tinke dat dit in flater is, fertel it dan jo learaar.",
     "redirectConfirm.title": "Gean fierder nei dyn akkount",
     "redirectConfirm.heading": "Gean fierder nei dyn akkount",
     "redirectConfirm.trust": "Troch fierder te gean krijt <strong>{{ display_url }}</strong> tagong ta dyn akkount.",

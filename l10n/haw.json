@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Hewa ka inoa mea hoʻohana, e ʻoluʻolu e hoʻohana wale i kēia mau mea: {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "nā leka liʻiliʻi, nā helu, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "ʻAʻole loaʻa ʻo {{ username }}, e ʻoluʻolu e koho i kekahi.",
+    "accountDetails.errorNameRefused": "ʻAʻole ʻae ʻia kēia inoa mea hoʻohana e ka kānana ʻakomi. E koho i kekahi inoa mea hoʻohana ʻē aʻe. Inā manaʻo ʻoe he hewa kēia, e haʻi aku i kou kumu.",
     "redirectConfirm.title": "Hoʻomau i kāu moʻokāki",
     "redirectConfirm.heading": "Hoʻomau i kāu moʻokāki",
     "redirectConfirm.trust": "Ma ka hoʻomau ʻana e hāʻawi ʻia ka ʻae ʻana o <strong>{{ display_url }}</strong> i kāu moʻokāki.",

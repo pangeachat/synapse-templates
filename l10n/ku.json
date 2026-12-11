@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ناوی بەکارهێنەر نادروستە، تکایە تەنها {{ allowed_characters }} بەکاربهێنە",
     "accountDetails.allowedCharacters": "پیتە بچووکەکان، ژمارەکان، ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} بەردەست نییە، تکایە یەکێکی تر هەڵبژێرە.",
+    "accountDetails.errorNameRefused": "فلتەرێکی خۆکار ڕێگە بەم ناوی بەکارهێنەرە نادات. تکایە ناوی بەکارهێنەرێکی تر هەڵبژێرە. ئەگەر پێتوایە ئەمە هەڵەیە، بە مامۆستاکەت بڵێ.",
     "redirectConfirm.title": "بەردەوام بە بۆ هەژمارەکەت",
     "redirectConfirm.heading": "بەردەوام بە بۆ هەژمارەکەت",
     "redirectConfirm.trust": "بەردەوامبوون ڕێگە بە <strong>{{ display_url }}</strong> دەدات دەستی بگات بە هەژمارەکەت.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Μη έγκυρο όνομα χρήστη, παρακαλώ χρησιμοποιήστε μόνο {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "πεζά γράμματα, ψηφία, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "Το {{ username }} δεν είναι διαθέσιμο, παρακαλώ επιλέξτε άλλο.",
+    "accountDetails.errorNameRefused": "Ένα αυτόματο φίλτρο δεν επιτρέπει αυτό το όνομα χρήστη. Παρακαλώ επιλέξτε άλλο όνομα χρήστη. Αν πιστεύετε ότι αυτό είναι λάθος, ενημερώστε τον δάσκαλό σας.",
     "redirectConfirm.title": "Συνέχεια στον λογαριασμό σας",
     "redirectConfirm.heading": "Συνέχεια στον λογαρουμεντο σας",
     "redirectConfirm.trust": "Συνεχίζοντας θα δώσετε στην <strong>{{ display_url }}</strong> πρόσβαση στον λογαριασμό σας.",

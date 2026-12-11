@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Jeneng pangguna ora valid, tulung mung gunakake {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "huruf cilik, angka, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ora kasedhiya, tulung pilih liyane.",
+    "accountDetails.errorNameRefused": "Filter otomatis ora ngidini jeneng panganggo iki. Mangga pilih jeneng panganggo liyane. Yen sampeyan ngira iki salah, kandhani guru sampeyan.",
     "redirectConfirm.title": "Terusake menyang akunmu",
     "redirectConfirm.heading": "Terusake menyang akunmu",
     "redirectConfirm.trust": "Terusake bakal menehi <strong>{{ display_url }}</strong> akses menyang akunmu.",

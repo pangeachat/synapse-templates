@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "غلط يوزرنيم، مهرباني ڪري صرف {{ allowed_characters }} استعمال ڪريو",
     "accountDetails.allowedCharacters": "ننڍا اکر، انگ، .، _، -، /، =",
     "accountDetails.errorNotAvailable": "{{ username }} موجود ناهي، مهرباني ڪري ٻيو چونڊيو.",
+    "accountDetails.errorNameRefused": "هڪ خودڪار فلٽر هن يوزرنيم جي اجازت نٿو ڏئي. مهرباني ڪري ٻيو يوزرنيم چونڊيو. جيڪڏهن توهان سمجهو ٿا ته اها غلطي آهي، پنهنجي استاد کي ٻڌايو.",
     "redirectConfirm.title": "پنهنجي اڪائونٽ ڏانهن اڳتي وڌو",
     "redirectConfirm.heading": "پنهنجي اڪائونٽ ڏانهن اڳتي وڌو",
     "redirectConfirm.trust": "اڳتي وڌڻ سان <strong>{{ display_url }}</strong> کي توهان جي اڪائونٽ تائين رسائي ملندي.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "অবৈধ ব্যৱহাৰকাৰী নাম, অনুগ্ৰহ কৰি কেৱল {{ allowed_characters }} ব্যৱহাৰ কৰক",
     "accountDetails.allowedCharacters": "সৰু আখৰ, অংক, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} উপলব্ধ নহয়, অনুগ্ৰহ কৰি আন এটা বাছনি কৰক।",
+    "accountDetails.errorNameRefused": "এটা স্বয়ংক্ৰিয় ফিল্টাৰে এই ব্যৱহাৰকাৰী নামটোৰ অনুমতি নিদিয়ে। অনুগ্ৰহ কৰি আন এটা ব্যৱহাৰকাৰী নাম বাছনি কৰক। যদি আপুনি ভাবে যে এইটো এটা ভুল, তেন্তে আপোনাৰ শিক্ষকক জনাওক।",
     "redirectConfirm.title": "আপোনাৰ একাউণ্টলৈ আগবাঢ়ক",
     "redirectConfirm.heading": "আপোনাৰ একাউণ্টলৈ আগবাঢ়ক",
     "redirectConfirm.trust": "আগবাঢ়িলে <strong>{{ display_url }}</strong> ক আপোনাৰ একাউণ্টত প্ৰৱেশৰ অনুমতি দিব।",

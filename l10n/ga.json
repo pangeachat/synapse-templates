@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ainm úsáideora neamhbhailí, ná húsáid ach {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "litreacha beaga, digití, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "Níl {{ username }} ar fáil, roghnaigh ceann eile, le do thoil.",
+    "accountDetails.errorNameRefused": "Ní cheadaíonn scagaire uathoibríoch an t-ainm úsáideora seo. Roghnaigh ainm úsáideora eile le do thoil. Má cheapann tú gur botún é seo, inis do do mhúinteoir.",
     "redirectConfirm.title": "Lean ar aghaidh chuig do chuntas",
     "redirectConfirm.heading": "Lean ar aghaidh chuig do chuntas",
     "redirectConfirm.trust": "Trí leanúint ar aghaidh, tabharfar rochtain ar do chuntas do <strong>{{ display_url }}</strong>.",

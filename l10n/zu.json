@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Igama lomsebenzisi alilona iqiniso, sicela usebenzise kuphela {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "izinhlamvu ezincane, izinombolo, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} alitholakali, sicela ukhethe elinye.",
+    "accountDetails.errorNameRefused": "Isihlungi esizenzakalelayo asilivumi leli gama lomsebenzisi. Sicela ukhethe elinye igama lomsebenzisi. Uma ucabanga ukuthi leli yiphutha, tshela uthisha wakho.",
     "redirectConfirm.title": "Qhubeka uye ku-akhawunti yakho",
     "redirectConfirm.heading": "Qhubeka uye ku-akhawunti yakho",
     "redirectConfirm.trust": "Ukuqhubeka kuzonikeza <strong>{{ display_url }}</strong> ukufinyelela ku-akhawunti yakho.",

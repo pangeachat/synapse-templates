@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "არასწორი მომხმარებლის სახელი, გთხოვთ, გამოიყენოთ მხოლოდ {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "პატარა ასოები, ციფრები, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} მიუწვდომელია, გთხოვთ, აირჩიოთ სხვა.",
+    "accountDetails.errorNameRefused": "ავტომატური ფილტრი არ უშვებს ამ მომხმარებლის სახელს. გთხოვთ, აირჩიოთ სხვა მომხმარებლის სახელი. თუ ფიქრობთ, რომ ეს შეცდომაა, აცნობეთ თქვენს მასწავლებელს.",
     "redirectConfirm.title": "გაგრძელება თქვენს ანგარიშზე",
     "redirectConfirm.heading": "გაგრძელება თქვენს ანგარიშზე",
     "redirectConfirm.trust": "გაგრძელება <strong>{{ display_url }}</strong>-ს მისცემს თქვენს ანგარიშზე წვდომას.",

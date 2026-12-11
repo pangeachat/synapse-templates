@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ئىناۋەتسىز ئىشلەتكۈچى نامى، پەقەت {{ allowed_characters }} نى ئىشلىتىڭ",
     "accountDetails.allowedCharacters": "كىچىك ھەرپلەر، رەقەملەر، ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ئىشلىتىشكە بولمايدۇ، باشقا بىرنى تاللاڭ.",
+    "accountDetails.errorNameRefused": "ئاپتوماتىك سۈزگۈچ بۇ ئىشلەتكۈچى نامىنى رۇخسەت قىلمايدۇ. باشقا ئىشلەتكۈچى نامى تاللاڭ. ئەگەر بۇنىڭ خاتالىق دەپ ئويلىسىڭىز، ئوقۇتقۇچىڭىزغا ئېيتىڭ.",
     "redirectConfirm.title": "ھېساباتىڭىزغا داۋاملاشتۇرۇڭ",
     "redirectConfirm.heading": "ھېساباتىڭىزغا داۋاملاشتۇرۇڭ",
     "redirectConfirm.trust": "داۋاملاشتۇرۇش <strong>{{ display_url }}</strong> غا ھېساباتىڭىزغا كىرىش ھوقۇقى بېرىدۇ.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Хэрэглэгчийн нэр буруу байна, зөвхөн {{ allowed_characters }} ашиглана уу",
     "accountDetails.allowedCharacters": "жижиг үсэг, тоо, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} боломжгүй байна, өөр нэр сонгоно уу.",
+    "accountDetails.errorNameRefused": "Автомат шүүлтүүр энэ хэрэглэгчийн нэрийг зөвшөөрөхгүй байна. Өөр хэрэглэгчийн нэр сонгоно уу. Хэрэв та үүнийг алдаа гэж үзэж байвал багшдаа мэдэгдээрэй.",
     "redirectConfirm.title": "Таны бүртгэл рүү үргэлжлүүлэх",
     "redirectConfirm.heading": "Таны бүртгэл рүү үргэлжлүүлэх",
     "redirectConfirm.trust": "Үргэлжлүүлснээр <strong>{{ display_url }}</strong> таны бүртгэлд нэвтрэх эрх олгоно.",

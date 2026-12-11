@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "చెల్లని వాడుకరి పేరు, దయచేసి {{ allowed_characters }} మాత్రమే ఉపయోగించండి",
     "accountDetails.allowedCharacters": "చిన్న అక్షరాలు, అంకెలు, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} అందుబాటులో లేదు, దయచేసి మరొకటి ఎంచుకోండి.",
+    "accountDetails.errorNameRefused": "ఆటోమేటిక్ ఫిల్టర్ ఈ యూజర్‌నేమ్‌ను అనుమతించదు. దయచేసి మరొక యూజర్‌నేమ్‌ను ఎంచుకోండి. ఇది పొరపాటు అని మీరు అనుకుంటే, మీ టీచర్‌కి చెప్పండి.",
     "redirectConfirm.title": "మీ ఖాతాకు కొనసాగించండి",
     "redirectConfirm.heading": "మీ ఖాతాకు కొనసాగించండి",
     "redirectConfirm.trust": "కొనసాగించడం వలన <strong>{{ display_url }}</strong>కి మీ ఖాతాకు ప్రాప్యత లభిస్తుంది.",

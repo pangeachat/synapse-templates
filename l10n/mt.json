@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Isem tal-utent invalidu, jekk jogħġbok uża biss {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "ittri żgħar, ċifri, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} mhuwiex disponibbli, jekk jogħġbok agħżel ieħor.",
+    "accountDetails.errorNameRefused": "Filtru awtomatiku ma jippermettix dan l-isem tal-utent. Jekk jogħġbok agħżel isem tal-utent ieħor. Jekk taħseb li dan huwa żball, għid lill-għalliem tiegħek.",
     "redirectConfirm.title": "Kompli għall-kont tiegħek",
     "redirectConfirm.heading": "Kompli għall-kont tiegħek",
     "redirectConfirm.trust": "Jekk tkompli, <strong>{{ display_url }}</strong> jingħata aċċess għall-kont tiegħek.",

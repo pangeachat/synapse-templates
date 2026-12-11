@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ناسم کارن نوم، مهرباني وکړئ یوازې {{ allowed_characters }} وکاروئ",
     "accountDetails.allowedCharacters": "کوچني توري، عددونه، .، _، -، /، =",
     "accountDetails.errorNotAvailable": "{{ username }} شتون نلري، مهرباني وکړئ بل انتخاب کړئ.",
+    "accountDetails.errorNameRefused": "یو اتوماتیک فلټر دا کارن-نوم نه مني. مهرباني وکړئ بل کارن-نوم وټاکئ. که تاسو فکر کوئ چې دا یوه تېروتنه ده، خپل ښوونکي ته ووایاست.",
     "redirectConfirm.title": "خپل حساب ته دوام ورکړئ",
     "redirectConfirm.heading": "خپل حساب ته دوام ورکړئ",
     "redirectConfirm.trust": "دوام ورکول به <strong>{{ display_url }}</strong> ته ستاسو حساب ته لاسرسی ورکړي.",

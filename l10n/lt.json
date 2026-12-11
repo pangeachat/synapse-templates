@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Neteisingas vartotojo vardas, prašome naudoti tik {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "mažąsias raides, skaitmenis, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} nepasiekiamas, prašome pasirinkti kitą.",
+    "accountDetails.errorNameRefused": "Automatinis filtras neleidžia šio vartotojo vardo. Pasirinkite kitą vartotojo vardą. Jei manote, kad tai klaida, praneškite savo mokytojui.",
     "redirectConfirm.title": "Tęsti prisijungimą prie paskyros",
     "redirectConfirm.heading": "Tęsti prisijungimą prie paskyros",
     "redirectConfirm.trust": "Tęsiant bus suteikta prieiga prie jūsų paskyros <strong>{{ display_url }}</strong>.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Magaca isticmaalaha ma ansax ahayn, fadlan isticmaal kaliya {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "xarfo yaryar, nambaro, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} lama heli karo, fadlan dooro mid kale.",
+    "accountDetails.errorNameRefused": "Shaandhayn otomaatig ah ayaa diiday magacan isticmaalaha. Fadlan dooro magac isticmaale kale. Haddii aad u malaynayso in tani tahay qalad, u sheeg macallinkaaga.",
     "redirectConfirm.title": "Sii wad koontadaada",
     "redirectConfirm.heading": "Sii wad koontadaada",
     "redirectConfirm.trust": "Sii wadiddu waxay siin doontaa <strong>{{ display_url }}</strong> marin u helidda koontadaada.",

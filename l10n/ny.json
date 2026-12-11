@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Dzina lolowera siloyenera, chonde gwiritsani ntchito {{ allowed_characters }} zokha",
     "accountDetails.allowedCharacters": "zilembo zazing'ono, manambala, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} palibe, chonde sankhani lina.",
+    "accountDetails.errorNameRefused": "Chosefa yodziwikiratu siyilola dzina la wogwiritsa ntchito ili. Chonde sankhani dzina lina la wogwiritsa ntchito. Ngati mukuganiza kuti ichi ndi cholakwika, uzani mphunzitsi wanu.",
     "redirectConfirm.title": "Pitirizani ku akaunti yanu",
     "redirectConfirm.heading": "Pitirizani ku akaunti yanu",
     "redirectConfirm.trust": "Kupitiriza kudzapatsa <strong>{{ display_url }}</strong> mwayi wopeza akaunti yanu.",

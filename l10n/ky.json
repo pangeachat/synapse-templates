@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Жараксыз колдонуучу аты, сураныч, {{ allowed_characters }} гана колдонуңуз",
     "accountDetails.allowedCharacters": "кичине тамгалар, сандар, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} жеткиликтүү эмес, башкасын тандаңыз.",
+    "accountDetails.errorNameRefused": "Автоматтык чыпка бул колдонуучу атына уруксат бербейт. Сураныч, башка колдонуучу атын тандаңыз. Эгер бул ката деп ойлосоңуз, мугалимиңизге айтыңыз.",
     "redirectConfirm.title": "Аккаунтуңузга өтүңүз",
     "redirectConfirm.heading": "Аккаунтуңузга өтүңүз",
     "redirectConfirm.trust": "Улантуу <strong>{{ display_url }}</strong> дарегине аккаунтуңузга кирүүгө уруксат берет.",

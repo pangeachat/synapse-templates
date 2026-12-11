@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nevalida uzantnomo, bonvolu uzi nur {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "minusklaj literoj, ciferoj, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ne disponeblas, bonvolu elekti alian.",
+    "accountDetails.errorNameRefused": "Aŭtomata filtrilo ne permesas ĉi tiun uzantnomon. Bonvolu elekti alian uzantnomon. Se vi pensas, ke tio estas eraro, diru al via instruisto.",
     "redirectConfirm.title": "Daŭrigi al via konto",
     "redirectConfirm.heading": "Daŭrigi al via konto",
     "redirectConfirm.trust": "Daŭrigante, vi donos al <strong>{{ display_url }}</strong> aliron al via konto.",

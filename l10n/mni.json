@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ꯑꯆꯨꯝꯕꯥ ꯌꯨꯖꯔꯅꯦꯝ ꯅꯠꯇꯦ, ꯐꯥꯎꯗꯥ {{ allowed_characters }} ꯈꯛ ꯁꯤꯖꯤꯟꯅꯕꯤꯌꯨ",
     "accountDetails.allowedCharacters": "ꯃꯈꯥ ꯊꯪꯕꯥ ꯂꯦꯠꯇꯔꯁꯤꯡ, ꯑꯉꯥꯡꯕꯥ ꯃꯤꯠ, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ꯐꯪꯗꯦ, ꯑꯇꯣꯞꯄꯥ ꯑꯃꯥ ꯈꯟꯕꯤꯌꯨ꯫",
+    "accountDetails.errorNameRefused": "ꯑꯣꯇꯣꯃꯦꯇꯤꯛ ꯐꯤꯜꯇꯔ ꯑꯃꯅꯥ ꯌꯨꯖꯔꯅꯦꯝ ꯑꯁꯤ ꯌꯥꯕꯥ ꯄꯤꯗꯦ꯫ ꯈꯨꯟꯅꯥ ꯌꯨꯖꯔꯅꯦꯝ ꯑꯃꯥ ꯈꯟꯕꯤꯌꯨ꯫ ꯅꯍꯥꯛꯅꯥ ꯑꯁꯤ ꯁꯤꯡꯅꯕꯥ ꯑꯃꯥ ꯅꯤ ꯍꯥꯌꯅꯥ ꯈꯟꯔꯕꯗꯤ, ꯅꯍꯥꯛꯀꯤ ꯑꯣꯖꯥꯗꯥ ꯍꯥꯌꯕꯤꯌꯨ꯫",
     "redirectConfirm.title": "ꯅꯍꯥꯛꯀꯤ ꯑꯀꯥꯎꯟꯠꯇꯥ ꯆꯠꯊꯣꯛꯎ",
     "redirectConfirm.heading": "ꯅꯍꯥꯛꯀꯤ ꯑꯀꯥꯎꯟꯠꯇꯥ ꯆꯠꯊꯣꯛꯎ",
     "redirectConfirm.trust": "ꯆꯠꯊꯣꯛꯄꯅꯥ <strong>{{ display_url }}</strong> ꯅꯍꯥꯛꯀꯤ ꯑꯀꯥꯎꯟꯠ ꯐꯪꯍꯟꯒꯅꯤ꯫",

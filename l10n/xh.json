@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Igama lomsebenzisi alisebenzi, nceda sebenzisa kuphela {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "oonobumba abancinci, amanani, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} alifumaneki, nceda ukhethe elinye.",
+    "accountDetails.errorNameRefused": "Isihluzi esizisebenzelayo asiluvumeli olu hlobo lwegama lomsebenzisi. Nceda ukhethe elinye igama lomsebenzisi. Ukuba ucinga ukuba oku kukuphazamiseka, xelela utitshala wakho.",
     "redirectConfirm.title": "Qhubeka uye kwiakhawunti yakho",
     "redirectConfirm.heading": "Qhubeka uye kwiakhawunti yakho",
     "redirectConfirm.trust": "Ukuqhubeka kuya kunika <strong>{{ display_url }}</strong> ukufikelela kwiakhawunti yakho.",

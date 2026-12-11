@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "അസാധുവായ ഉപയോക്തൃനാമം, ദയവായി {{ allowed_characters }} മാത്രം ഉപയോഗിക്കുക",
     "accountDetails.allowedCharacters": "ചെറിയ അക്ഷരങ്ങൾ, അക്കങ്ങൾ, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ലഭ്യമല്ല, ദയവായി മറ്റൊന്ന് തിരഞ്ഞെടുക്കുക.",
+    "accountDetails.errorNameRefused": "ഒരു ഓട്ടോമാറ്റിക് ഫിൽട്ടർ ഈ യൂസർ നെയിം അനുവദിക്കുന്നില്ല. ദയവായി മറ്റൊരു യൂസർ നെയിം തിരഞ്ഞെടുക്കുക. ഇത് ഒരു തെറ്റാണെന്ന് നിങ്ങൾ കരുതുന്നുവെങ്കിൽ, നിങ്ങളുടെ അധ്യാപകനോട് പറയുക.",
     "redirectConfirm.title": "നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് തുടരുക",
     "redirectConfirm.heading": "നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് തുടരുക",
     "redirectConfirm.trust": "തുടരുന്നത് <strong>{{ display_url }}</strong>-ന് നിങ്ങളുടെ അക്കൗണ്ടിലേക്ക് പ്രവേശനം നൽകും.",

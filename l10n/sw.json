@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Jina la mtumiaji si sahihi, tafadhali tumia herufi hizi tu {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "herufi ndogo, nambari, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} haipatikani, tafadhali chagua nyingine.",
+    "accountDetails.errorNameRefused": "Kichujio otomatiki hakiruhusu jina hili la mtumiaji. Tafadhali chagua jina lingine la mtumiaji. Ikiwa unafikiri hili ni kosa, mwambie mwalimu wako.",
     "redirectConfirm.title": "Endelea kwenye akaunti yako",
     "redirectConfirm.heading": "Endelea kwenye akaunti yako",
     "redirectConfirm.trust": "Kuendelea kutampa <strong>{{ display_url }}</strong> ufikiaji wa akaunti yako.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Enw defnyddiwr annilys, defnyddiwch {{ allowed_characters }} yn unig",
     "accountDetails.allowedCharacters": "llythrennau bach, digidau, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "Nid yw {{ username }} ar gael, dewiswch un arall.",
+    "accountDetails.errorNameRefused": "Nid yw hidlydd awtomatig yn caniatáu'r enw defnyddiwr hwn. Dewiswch enw defnyddiwr arall. Os credwch fod hwn yn gamgymeriad, dywedwch wrth eich athro.",
     "redirectConfirm.title": "Parhau i'ch cyfrif",
     "redirectConfirm.heading": "Parhau i'ch cyfrif",
     "redirectConfirm.trust": "Bydd parhau yn rhoi mynediad i <strong>{{ display_url }}</strong> i'ch cyfrif.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Erabiltzaile-izen baliogabea, mesedez erabili soilik {{ allowed_characters }}.",
     "accountDetails.allowedCharacters": "minuskuletan, zenbakiak, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ez dago eskuragarri, mesedez aukeratu beste bat.",
+    "accountDetails.errorNameRefused": "Erabiltzaile-izen hau ez du iragazki automatiko batek onartzen. Mesedez, aukeratu beste erabiltzaile-izen bat. Akats bat dela uste baduzu, esan irakasleari.",
     "redirectConfirm.title": "Jarraitu zure kontura",
     "redirectConfirm.heading": "Jarraitu zure kontura",
     "redirectConfirm.trust": "Jarraitzeak <strong>{{ display_url }}</strong>-ri zure konturako sarbidea emango dio.",

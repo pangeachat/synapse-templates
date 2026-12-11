@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Yaroqsiz foydalanuvchi nomi, iltimos, faqat {{ allowed_characters }} dan foydalaning",
     "accountDetails.allowedCharacters": "kichik harflar, raqamlar, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} mavjud emas, iltimos, boshqasini tanlang.",
+    "accountDetails.errorNameRefused": "Avtomatik filtr bu foydalanuvchi nomiga ruxsat bermaydi. Iltimos, boshqa foydalanuvchi nomi tanlang. Agar bu xato deb o‘ylasangiz, o‘qituvchingizga xabar bering.",
     "redirectConfirm.title": "Hisobingizga o'tish",
     "redirectConfirm.heading": "Hisobingizga o'tish",
     "redirectConfirm.trust": "Davom etish <strong>{{ display_url }}</strong> ga hisobingizga kirish huquqini beradi.",

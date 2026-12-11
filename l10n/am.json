@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ልክ ያልሆነ የተጠቃሚ ስም፣ እባክዎ {{ allowed_characters }} ብቻ ይጠቀሙ።",
     "accountDetails.allowedCharacters": "ትንንሽ ፊደላት፣ አሃዞች፣ .፣ _፣ -፣ /፣ =",
     "accountDetails.errorNotAvailable": "{{ username }} አይገኝም፣ እባክዎ ሌላ ይምረጡ።",
+    "accountDetails.errorNameRefused": "አውቶማቲክ ማጣሪያ ይህን የተጠቃሚ ስም አይፈቅድም። እባክዎ ሌላ የተጠቃሚ ስም ይምረጡ። ይህ ስህተት ነው ብለው ካሰቡ፣ ለመምህርዎ ይንገሩ።",
     "redirectConfirm.title": "ወደ መለያዎ ይቀጥሉ",
     "redirectConfirm.heading": "ወደ መለያዎ ይቀጥሉ",
     "redirectConfirm.trust": "መቀጠል <strong>{{ display_url }}</strong> ወደ መለያዎ እንዲገባ ፍቃድ ይሰጣል።",

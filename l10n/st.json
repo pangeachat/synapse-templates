@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Lebitso la mosebedisi ha le a nepahetsa, ka kopo sebedisa feela {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "ditlhaku tse nyane, dinomoro, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ha e fumanehe, ka kopo kgetha e nngwe.",
+    "accountDetails.errorNameRefused": "Sefe e iketsang ha e lumelle lebitso la mosebelisi lena. Ka kopo, khetha lebitso le leng la mosebelisi. Haeba u nahana hore sena ke phoso, bolella tichere ea hau.",
     "redirectConfirm.title": "Tswela pele ho akhaonto ya hao",
     "redirectConfirm.heading": "Tswela pele ho akhaonto ya hao",
     "redirectConfirm.trust": "Ho tswela pele ho tla fa <strong>{{ display_url }}</strong> monyetla wa ho kena akhaontong ya hao.",

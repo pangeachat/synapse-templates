@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Zita rekushandisa risiri chairo, ndapota shandisa chete {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "mabhii madiki, nhamba, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} harishandiswe, ndapota sarudza rimwe.",
+    "accountDetails.errorNameRefused": "Sefa inoshanda yega haibvumidze zita rekushandisa iri. Ndapota sarudza rimwe zita rekushandisa. Kana uchifunga kuti ikukanganisa, udza mudzidzisi wako.",
     "redirectConfirm.title": "Enderera kuaccount yako",
     "redirectConfirm.heading": "Enderera kuaccount yako",
     "redirectConfirm.trust": "Kuenderera mberi kuchapa <strong>{{ display_url }}</strong> mukana wekuwana account yako.",

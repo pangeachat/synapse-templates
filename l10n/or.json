@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ଅବୈଧ ଉପଯୋଗକର୍ତ୍ତା ନାମ, ଦୟାକରି କେବଳ {{ allowed_characters }} ବ୍ୟବହାର କରନ୍ତୁ",
     "accountDetails.allowedCharacters": "ଛୋଟ ଅକ୍ଷର, ଅଙ୍କ, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ଉପଲବ୍ଧ ନାହିଁ, ଦୟାକରି ଅନ୍ୟଟିଏ ବାଛନ୍ତୁ।",
+    "accountDetails.errorNameRefused": "ଏକ ସ୍ୱୟଂଚାଳିତ ଫିଲ୍ଟର ଏହି ଉପଯୋଗକର୍ତ୍ତା ନାମକୁ ଅନୁମତି ଦେଉନାହିଁ। ଦୟାକରି ଅନ୍ୟ ଏକ ଉପଯୋଗକର୍ତ୍ତା ନାମ ବାଛନ୍ତୁ। ଯଦି ଆପଣ ଭାବୁଛନ୍ତି ଏହା ଏକ ଭୁଲ୍, ତେବେ ଆପଣଙ୍କ ଶିକ୍ଷକଙ୍କୁ ଜଣାନ୍ତୁ।",
     "redirectConfirm.title": "ଆପଣଙ୍କ ଆକାଉଣ୍ଟ୍ କୁ ଆଗକୁ ବଢ଼ନ୍ତୁ",
     "redirectConfirm.heading": "ଆପଣଙ୍କ ଆକାଉଣ୍ଟ୍ କୁ ଆଗକୁ ବଢ଼ନ୍ତୁ",
     "redirectConfirm.trust": "ଆଗକୁ ବଢ଼ିବା ଦ୍ୱାରା <strong>{{ display_url }}</strong> କୁ ଆପଣଙ୍କ ଆକାଉଣ୍ଟ୍ କୁ ପ୍ରବେଶ ଅନୁମତି ମିଳିବ।",

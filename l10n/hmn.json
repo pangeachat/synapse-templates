@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Lub npe siv tsis raug, thov tsuas siv {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "cov ntawv me, cov lej, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} tsis muaj, thov xaiv lwm tus.",
+    "accountDetails.errorNameRefused": "Ib qho tshuaj ntsuam xyuas tsis pub lub npe siv no. Thov xaiv lwm lub npe siv. Yog tias koj xav tias qhov no yog qhov yuam kev, qhia rau koj tus kws qhia ntawv.",
     "redirectConfirm.title": "Mus rau koj tus account",
     "redirectConfirm.heading": "Mus rau koj tus account",
     "redirectConfirm.trust": "Mus ntxiv yuav tso cai rau <strong>{{ display_url }}</strong> nkag mus rau koj tus account.",

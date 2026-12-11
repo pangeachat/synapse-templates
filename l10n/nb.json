@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ugyldig brukernavn, vennligst bruk kun {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "små bokstaver, tall, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} er ikke tilgjengelig, vennligst velg et annet.",
+    "accountDetails.errorNameRefused": "Et automatisk filter tillater ikke dette brukernavnet. Velg et annet brukernavn. Hvis du tror dette er en feil, gi beskjed til læreren din.",
     "redirectConfirm.title": "Fortsett til kontoen din",
     "redirectConfirm.heading": "Fortsett til kontoen din",
     "redirectConfirm.trust": "Ved å fortsette gir du <strong>{{ display_url }}</strong> tilgang til kontoen din.",

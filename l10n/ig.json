@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Aha njirimara ezighi ezi, biko jiri naanị {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "mkpụrụedemede pere mpe, nọmba, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} adịghị, biko họrọ nke ọzọ.",
+    "accountDetails.errorNameRefused": "Ihe nzacha akpaaka anaghị ekwe aha njirimara a. Biko họrọ aha njirimara ọzọ. Ọ bụrụ na i chere na nke a bụ mmejọ, gwa onye nkuzi gị.",
     "redirectConfirm.title": "Gaa n'ihu na akaụntụ gị",
     "redirectConfirm.heading": "Gaa n'ihu na akaụntụ gị",
     "redirectConfirm.trust": "Ịga n'ihu ga-enye <strong>{{ display_url }}</strong> ohere ịnweta akaụntụ gị.",

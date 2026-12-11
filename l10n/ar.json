@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "اسم مستخدم غير صالح، يرجى استخدام {{ allowed_characters }} فقط",
     "accountDetails.allowedCharacters": "أحرف صغيرة، أرقام، .، _، -، /، =",
     "accountDetails.errorNotAvailable": "{{ username }} غير متاح، يرجى اختيار اسم آخر.",
+    "accountDetails.errorNameRefused": "لا يسمح الفلتر التلقائي باسم المستخدم هذا. الرجاء اختيار اسم مستخدم آخر. إذا كنت تعتقد أن هذا خطأ، فأخبر معلمك.",
     "redirectConfirm.title": "تابع إلى حسابك",
     "redirectConfirm.heading": "تابع إلى حسابك",
     "redirectConfirm.trust": "ستمنح المتابعة <strong>{{ display_url }}</strong> إمكانية الوصول إلى حسابك.",

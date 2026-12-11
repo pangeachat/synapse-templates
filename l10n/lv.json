@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nederīgs lietotājvārds, lūdzu, izmantojiet tikai {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "mazie burti, cipari, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} nav pieejams, lūdzu, izvēlieties citu.",
+    "accountDetails.errorNameRefused": "Automātiskais filtrs neatļauj šo lietotājvārdu. Lūdzu, izvēlieties citu lietotājvārdu. Ja uzskatāt, ka tā ir kļūda, pastāstiet savam skolotājam.",
     "redirectConfirm.title": "Turpināt uz savu kontu",
     "redirectConfirm.heading": "Turpināt uz savu kontu",
     "redirectConfirm.trust": "Turpinot, vietnei <strong>{{ display_url }}</strong> tiks piešķirta piekļuve jūsu kontam.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Ngaran pamaké teu valid, punten ngan ukur nganggo {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "huruf leutik, angka, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} teu sayogi, punten pilih anu sanés.",
+    "accountDetails.errorNameRefused": "Saringan otomatis henteu ngidinan ngaran pamaké ieu. Mangga pilih ngaran pamaké sanes. Upami anjeun nganggap ieu kalepatan, wartosan guru anjeun.",
     "redirectConfirm.title": "Teraskeun ka akun anjeun",
     "redirectConfirm.heading": "Teraskeun ka akun anjeun",
     "redirectConfirm.trust": "Neruskeun bakal masihan <strong>{{ display_url }}</strong> aksés ka akun anjeun.",

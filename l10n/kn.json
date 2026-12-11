@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ಅಮಾನ್ಯ ಬಳಕೆದಾರ ಹೆಸರು, ದಯವಿಟ್ಟು {{ allowed_characters }} ಮಾತ್ರ ಬಳಸಿ",
     "accountDetails.allowedCharacters": "ಸಣ್ಣ ಅಕ್ಷರಗಳು, ಅಂಕೆಗಳು, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ಲಭ್ಯವಿಲ್ಲ, ದಯವಿಟ್ಟು ಇನ್ನೊಂದನ್ನು ಆರಿಸಿ.",
+    "accountDetails.errorNameRefused": "ಸ್ವಯಂಚಾಲಿತ ಫಿಲ್ಟರ್ ಈ ಬಳಕೆದಾರ ಹೆಸರನ್ನು ಅನುಮತಿಸುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ಇನ್ನೊಂದು ಬಳಕೆದಾರ ಹೆಸರನ್ನು ಆರಿಸಿ. ಇದು ತಪ್ಪಾಗಿದೆ ಎಂದು ನೀವು ಭಾವಿಸಿದರೆ, ನಿಮ್ಮ ಶಿಕ್ಷಕರಿಗೆ ತಿಳಿಸಿ.",
     "redirectConfirm.title": "ನಿಮ್ಮ ಖಾತೆಗೆ ಮುಂದುವರಿಯಿರಿ",
     "redirectConfirm.heading": "ನಿಮ್ಮ ಖಾತೆಗೆ ಮುಂದುವರಿಯಿರಿ",
     "redirectConfirm.trust": "ಮುಂದುವರಿಯುವುದರಿಂದ <strong>{{ display_url }}</strong> ಗೆ ನಿಮ್ಮ ಖಾತೆಗೆ ಪ್ರವೇಶವನ್ನು ನೀಡುತ್ತದೆ.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nomen usoris invalidum, quaeso tantum utere {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "litterae minores, numeri, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} non est praesto, quaeso alium elige.",
+    "accountDetails.errorNameRefused": "Nomen usoris hoc sponte reiectum est. Elige aliud nomen usoris. Si hoc errorem esse putas, dic magistro tuo.",
     "redirectConfirm.title": "Perge ad rationem tuam",
     "redirectConfirm.heading": "Perge ad rationem tuam",
     "redirectConfirm.trust": "Pergens dabit <strong>{{ display_url }}</strong> aditum ad rationem tuam.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "用戶名無效，請只使用 {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "小寫字母、數字、.、_、-、/、=",
     "accountDetails.errorNotAvailable": "{{ username }} 不可用，請選擇另一個。",
+    "accountDetails.errorNameRefused": "自動篩選器不允許使用此用戶名。請選擇另一個用戶名。如果你認為這是錯誤，請告知你的老師。",
     "redirectConfirm.title": "繼續前往你的帳戶",
     "redirectConfirm.heading": "繼續前往你的帳戶",
     "redirectConfirm.trust": "繼續將授予 <strong>{{ display_url }}</strong> 存取你帳戶的權限。",

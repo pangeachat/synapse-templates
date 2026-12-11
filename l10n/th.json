@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ชื่อผู้ใช้ไม่ถูกต้อง โปรดใช้เฉพาะ {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "ตัวอักษรพิมพ์เล็ก, ตัวเลข, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ไม่พร้อมใช้งาน โปรดเลือกชื่ออื่น",
+    "accountDetails.errorNameRefused": "ตัวกรองอัตโนมัติไม่อนุญาตให้ใช้ชื่อผู้ใช้นี้ โปรดเลือกชื่อผู้ใช้อื่น หากคุณคิดว่านี่เป็นข้อผิดพลาด โปรดแจ้งครูของคุณ",
     "redirectConfirm.title": "ดำเนินการต่อยังบัญชีของคุณ",
     "redirectConfirm.heading": "ดำเนินการต่อยังบัญชีของคุณ",
     "redirectConfirm.trust": "การดำเนินการต่อจะให้สิทธิ์ <strong>{{ display_url }}</strong> ในการเข้าถึงบัญชีของคุณ",

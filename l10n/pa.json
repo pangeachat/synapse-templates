@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ਅਵੈਧ ਯੂਜ਼ਰਨੇਮ, ਕਿਰਪਾ ਕਰਕੇ ਸਿਰਫ਼ {{ allowed_characters }} ਦੀ ਵਰਤੋਂ ਕਰੋ",
     "accountDetails.allowedCharacters": "ਛੋਟੇ ਅੱਖਰ, ਅੰਕ, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ਉਪਲਬਧ ਨਹੀਂ ਹੈ, ਕਿਰਪਾ ਕਰਕੇ ਕੋਈ ਹੋਰ ਚੁਣੋ।",
+    "accountDetails.errorNameRefused": "ਇੱਕ ਆਟੋਮੈਟਿਕ ਫਿਲਟਰ ਇਸ ਯੂਜ਼ਰਨੇਮ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੰਦਾ। ਕਿਰਪਾ ਕਰਕੇ ਕੋਈ ਹੋਰ ਯੂਜ਼ਰਨੇਮ ਚੁਣੋ। ਜੇਕਰ ਤੁਹਾਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਇਹ ਕੋਈ ਗਲਤੀ ਹੈ, ਤਾਂ ਆਪਣੇ ਅਧਿਆਪਕ ਨੂੰ ਦੱਸੋ।",
     "redirectConfirm.title": "ਆਪਣੇ ਖਾਤੇ 'ਤੇ ਜਾਰੀ ਰੱਖੋ",
     "redirectConfirm.heading": "ਆਪਣੇ ਖਾਤੇ 'ਤੇ ਜਾਰੀ ਰੱਖੋ",
     "redirectConfirm.trust": "ਜਾਰੀ ਰੱਖਣ ਨਾਲ <strong>{{ display_url }}</strong> ਨੂੰ ਤੁਹਾਡੇ ਖਾਤੇ ਤੱਕ ਪਹੁੰਚ ਮਿਲੇਗੀ।",

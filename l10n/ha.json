@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Sunan mai amfani mara inganci, da fatan za a yi amfani da {{ allowed_characters }} kawai",
     "accountDetails.allowedCharacters": "ƙananan haruffa, lambobi, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} baya samuwa, da fatan za a zaɓi wani.",
+    "accountDetails.errorNameRefused": "Wani tace-tace ta atomatik bai yarda da wannan sunan mai amfani ba. Don Allah a zaɓi wani sunan mai amfani. Idan kuna ganin kuskure ne, ku gaya wa malamin ku.",
     "redirectConfirm.title": "Ci gaba zuwa asusunka",
     "redirectConfirm.heading": "Ci gaba zuwa asusunka",
     "redirectConfirm.trust": "Ci gaba zai ba <strong>{{ display_url }}</strong> damar shiga asusunka.",

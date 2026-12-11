@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "ຊື່ຜູ້ໃຊ້ບໍ່ຖືກຕ້ອງ, ກະລຸນາໃຊ້ພຽງແຕ່ {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "ຕົວອັກສອນນ້ອຍ, ຕົວເລກ, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ບໍ່ສາມາດໃຊ້ໄດ້, ກະລຸນາເລືອກອັນອື່ນ.",
+    "accountDetails.errorNameRefused": "ຕົວກອງອັດຕະໂນມັດບໍ່ອະນຸຍາດຊື່ຜູ້ໃຊ້ນີ້. ກະລຸນາເລືອກຊື່ຜູ້ໃຊ້ອື່ນ. ຖ້າທ່ານຄິດວ່ານີ້ແມ່ນຂໍ້ຜິດພາດ, ໃຫ້ບອກຄູສອນຂອງທ່ານ.",
     "redirectConfirm.title": "ສືບຕໍ່ໄປທີ່ບັນຊີຂອງທ່ານ",
     "redirectConfirm.heading": "ສືບຕໍ່ໄປທີ່ບັນຊີຂອງທ່ານ",
     "redirectConfirm.trust": "ການສືບຕໍ່ຈະອະນຸຍາດໃຫ້ <strong>{{ display_url }}</strong> ເຂົ້າເຖິງບັນຊີຂອງທ່ານ.",

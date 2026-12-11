@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "غلط یوزر نیم، براہ کرم صرف {{ allowed_characters }} استعمال کریں۔",
     "accountDetails.allowedCharacters": "چھوٹے حروف، ہندسے، .، _، -، /، =",
     "accountDetails.errorNotAvailable": "{{ username }} دستیاب نہیں ہے، براہ کرم کوئی اور منتخب کریں۔",
+    "accountDetails.errorNameRefused": "ایک خودکار فلٹر اس صارف نام کی اجازت نہیں دیتا۔ براہ کرم کوئی دوسرا صارف نام منتخب کریں۔ اگر آپ کو لگتا ہے کہ یہ غلطی ہے تو اپنے استاد کو بتائیں۔",
     "redirectConfirm.title": "اپنے اکاؤنٹ پر جاری رکھیں",
     "redirectConfirm.heading": "اپنے اکاؤنٹ پر جاری رکھیں",
     "redirectConfirm.trust": "جاری رکھنے سے <strong>{{ display_url }}</strong> کو آپ کے اکاؤنٹ تک رسائی حاصل ہو جائے گی۔",

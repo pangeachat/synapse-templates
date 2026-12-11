@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Hindi valid ang username, mangyaring gamitin lamang ang {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "maliliit na letra, numero, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "Hindi available ang {{ username }}, mangyaring pumili ng iba.",
+    "accountDetails.errorNameRefused": "Hindi pinapayagan ng awtomatikong filter ang username na ito. Mangyaring pumili ng ibang username. Kung sa tingin mo ay mali ito, sabihin sa iyong guro.",
     "redirectConfirm.title": "Magpatuloy sa iyong account",
     "redirectConfirm.heading": "Magpatuloy sa iyong account",
     "redirectConfirm.trust": "Ang pagpapatuloy ay magbibigay ng access sa iyong account sa <strong>{{ display_url }}</strong>.",

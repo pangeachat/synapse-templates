@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Nume de utilizator invalid, te rugăm să folosești doar {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "litere mici, cifre, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} nu este disponibil, te rugăm să alegi altul.",
+    "accountDetails.errorNameRefused": "Un filtru automat nu permite acest nume de utilizator. Te rugăm să alegi un alt nume de utilizator. Dacă crezi că este o greșeală, anunță-ți profesorul.",
     "redirectConfirm.title": "Continuă către contul tău",
     "redirectConfirm.heading": "Continuă către contul tău",
     "redirectConfirm.trust": "Continuarea va acorda <strong>{{ display_url }}</strong> acces la contul tău.",

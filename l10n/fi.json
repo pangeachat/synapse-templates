@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Virheellinen käyttäjätunnus, käytä vain {{ allowed_characters }}.",
     "accountDetails.allowedCharacters": "pieniä kirjaimia, numeroita, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} ei ole saatavilla, valitse toinen.",
+    "accountDetails.errorNameRefused": "Automaattinen suodatin ei salli tätä käyttäjänimeä. Valitse toinen käyttäjänimi. Jos uskot tämän olevan virhe, kerro siitä opettajallesi.",
     "redirectConfirm.title": "Jatka tilillesi",
     "redirectConfirm.heading": "Jatka tilillesi",
     "redirectConfirm.trust": "Jatkamalla annat <strong>{{ display_url }}</strong>-sivustolle pääsyn tilillesi.",

@@ -12,6 +12,7 @@
     "accountDetails.errorInvalidCharacters": "Недопустимое имя пользователя, пожалуйста, используйте только {{ allowed_characters }}",
     "accountDetails.allowedCharacters": "строчные буквы, цифры, ., _, -, /, =",
     "accountDetails.errorNotAvailable": "{{ username }} недоступно, пожалуйста, выберите другое.",
+    "accountDetails.errorNameRefused": "Автоматический фильтр не разрешает это имя пользователя. Пожалуйста, выберите другое имя пользователя. Если вы считаете, что это ошибка, сообщите учителю.",
     "redirectConfirm.title": "Перейти в аккаунт",
     "redirectConfirm.heading": "Перейти в аккаунт",
     "redirectConfirm.trust": "Продолжение предоставит <strong>{{ display_url }}</strong> доступ к вашему аккаунту.",

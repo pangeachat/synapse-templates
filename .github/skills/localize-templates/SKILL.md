@@ -15,7 +15,6 @@ Two things move together here: the **catalog** (`l10n/*.json`, the source of tru
 | --- | --- |
 | A PR added key(s) to `l10n/en.json`; the **l10n-sync gate** is failing | `uv run scripts/translate/backfill_l10n.py --refresh` |
 | A language has **no `l10n/<lang>.json` at all** (new L1s) | `uv run scripts/translate/backfill_l10n.py --workers 10` |
-| The English wording of an **existing key changed** (the gate only warns) | `uv run scripts/translate/backfill_l10n.py --keys registrationSuccess.body` |
 | Translate or fully re-translate **one locale** | `uv run scripts/translate/translate_gemini.py --lang sw --name Swahili` (smoke test: `--dry`) |
 | Only the emitted tables are stale (no translation needed) | `uv run scripts/translate/emit_l10n.py` |
 

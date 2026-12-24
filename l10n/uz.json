@@ -1,6 +1,6 @@
 {
     "@@locale": "uz",
-    "@@last_modified": "2026-08-05 12:22:37.142521",
+    "@@last_modified": "2026-12-24 09:59:38.062208",
     "accountDetails.title": "Hisobingizni yarating",
     "accountDetails.heading": "Hisobingizni yarating",
     "accountDetails.intro": "Bu majburiy. {{ server_name }} da hisobingizni yaratish uchun davom eting. Keyinchalik buni o'zgartira olmaysiz.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Rahmat",
     "authSuccess.mayClose": "Endi bu oynani yopishingiz va ilovaga qaytishingiz mumkin",
     "registrationSuccess.title": "Tasdiqlash muvaffaqiyatli",
-    "registrationSuccess.body": "Tabriklaymiz! Sizning elektron pochtangiz tasdiqlandi. Iltimos, kirish uchun ilovaga qayting!",
+    "registrationSuccess.body": "Tabriklaymiz! Sizning emailingiz tasdiqlandi. Davom etish uchun ilovaga qayting.",
     "passwordResetConfirm.title": "Parolni tiklashni tasdiqlash",
     "passwordResetConfirm.intro": "Siz <strong>Pangea Chat hisobingiz parolini tiklashni</strong> so'radingiz. Ushbu harakatni tasdiqlash uchun quyidagi havolani bosing.",
     "passwordResetConfirm.disclaimer": "Agar siz buni qilmoqchi bo'lmagan bo'lsangiz, iltimos, ushbu sahifani yoping va parolingiz o'zgartirilmaydi.",

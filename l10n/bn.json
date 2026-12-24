@@ -1,6 +1,6 @@
 {
     "@@locale": "bn",
-    "@@last_modified": "2026-08-05 12:21:37.542757",
+    "@@last_modified": "2026-12-24 09:59:08.509829",
     "accountDetails.title": "আপনার অ্যাকাউন্ট তৈরি করুন",
     "accountDetails.heading": "আপনার অ্যাকাউন্ট তৈরি করুন",
     "accountDetails.intro": "এটি আবশ্যক। {{ server_name }}-এ আপনার অ্যাকাউন্ট তৈরি করতে চালিয়ে যান। আপনি পরে এটি পরিবর্তন করতে পারবেন না।",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "ধন্যবাদ",
     "authSuccess.mayClose": "আপনি এখন এই উইন্ডোটি বন্ধ করে অ্যাপ্লিকেশনে ফিরে যেতে পারেন",
     "registrationSuccess.title": "যাচাইকরণ সফল",
-    "registrationSuccess.body": "অভিনন্দন! আপনার ইমেল যাচাই করা হয়েছে। সাইন ইন করতে অনুগ্রহ করে অ্যাপে ফিরে যান!",
+    "registrationSuccess.body": "অভিনন্দন! আপনার ইমেল যাচাই করা হয়েছে। চালিয়ে যাওয়ার জন্য অ্যাপে ফিরে যান।",
     "passwordResetConfirm.title": "পাসওয়ার্ড রিসেট নিশ্চিতকরণ",
     "passwordResetConfirm.intro": "আপনি <strong>আপনার Pangea Chat অ্যাকাউন্টের পাসওয়ার্ড রিসেট করার</strong> অনুরোধ করেছেন। এই কাজটি নিশ্চিত করতে নিচের লিঙ্কে ক্লিক করুন।",
     "passwordResetConfirm.disclaimer": "আপনি যদি এটি করতে না চান, তাহলে অনুগ্রহ করে এই পৃষ্ঠাটি বন্ধ করুন এবং আপনার পাসওয়ার্ড পরিবর্তন করা হবে না।",

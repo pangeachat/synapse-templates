@@ -1,6 +1,6 @@
 {
     "@@locale": "mt",
-    "@@last_modified": "2026-08-05 12:22:16.331178",
+    "@@last_modified": "2026-12-24 09:59:28.118360",
     "accountDetails.title": "Oħloq il-kont tiegħek",
     "accountDetails.heading": "Oħloq il-kont tiegħek",
     "accountDetails.intro": "Dan huwa meħtieġ. Kompli biex toħloq il-kont tiegħek fuq {{ server_name }}. Ma tistax tibdel dan aktar tard.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Grazzi",
     "authSuccess.mayClose": "Issa tista' tagħlaq din it-tieqa u terġa' lura għall-applikazzjoni",
     "registrationSuccess.title": "Verifika b'Suċċess",
-    "registrationSuccess.body": "Prosit! L-email tiegħek ġiet ivverifikata. Jekk jogħġbok erġa' lura għall-app biex tidħol!",
+    "registrationSuccess.body": "Prosit! L-email tiegħek ġiet verifikata. Erġa' lura għall-app biex tkompli.",
     "passwordResetConfirm.title": "Konferma tal-issettjar mill-ġdid tal-password",
     "passwordResetConfirm.intro": "Tlabt biex <strong>issettja mill-ġdid il-password tal-kont tiegħek ta' Pangea Chat</strong>. Ikklikkja l-link hawn taħt biex tikkonferma din l-azzjoni.",
     "passwordResetConfirm.disclaimer": "Jekk ma ridtx tagħmel dan, jekk jogħġbok agħlaq din il-paġna u l-password tiegħek ma tinbidilx.",

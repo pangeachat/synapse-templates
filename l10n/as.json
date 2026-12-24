@@ -1,6 +1,6 @@
 {
     "@@locale": "as",
-    "@@last_modified": "2026-08-05 12:21:40.421971",
+    "@@last_modified": "2026-12-24 09:59:08.629841",
     "accountDetails.title": "আপোনাৰ একাউণ্ট সৃষ্টি কৰক",
     "accountDetails.heading": "আপোনাৰ একাউণ্ট সৃষ্টি কৰক",
     "accountDetails.intro": "এইটো প্ৰয়োজনীয়। {{ server_name }} ত আপোনাৰ একাউণ্ট সৃষ্টি কৰিবলৈ আগবাঢ়ক। আপুনি পিছত এইটো সলনি কৰিব নোৱাৰে।",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "ধন্যবাদ",
     "authSuccess.mayClose": "আপুনি এতিয়া এই উইণ্ডোখন বন্ধ কৰি এপ্লিকেচনলৈ ঘূৰি যাব পাৰে",
     "registrationSuccess.title": "প্ৰমাণীকৰণ সফল",
-    "registrationSuccess.body": "অভিনন্দন! আপোনাৰ ইমেইল প্ৰমাণিত হৈছে। অনুগ্ৰহ কৰি ছাইন ইন কৰিবলৈ এপলৈ ঘূৰি যাওক!",
+    "registrationSuccess.body": "অভিনন্দন! আপোনাৰ ইমেইল পৰীক্ষা কৰা হৈছে। আগবাঢ়ি যাবলৈ এপলৈ উভতি যাওক।",
     "passwordResetConfirm.title": "পাছৱৰ্ড পুনৰ সংহতি নিশ্চিতকৰণ",
     "passwordResetConfirm.intro": "আপুনি <strong>আপোনাৰ Pangea Chat একাউণ্টৰ পাছৱৰ্ড পুনৰ সংহতি কৰিবলৈ</strong> অনুৰোধ কৰিছে। এই কাৰ্য্য নিশ্চিত কৰিবলৈ তলৰ লিংকটোত ক্লিক কৰক।",
     "passwordResetConfirm.disclaimer": "যদি আপুনি এইটো কৰিব বিচৰা নাছিল, তেন্তে অনুগ্ৰহ কৰি এই পৃষ্ঠাখন বন্ধ কৰক আৰু আপোনাৰ পাছৱৰ্ড সলনি কৰা নহ'ব।",

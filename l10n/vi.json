@@ -1,6 +1,6 @@
 {
     "@@locale": "vi",
-    "@@last_modified": "2026-08-05 12:22:36.942760",
+    "@@last_modified": "2026-12-24 09:59:38.307087",
     "accountDetails.title": "Tạo tài khoản của bạn",
     "accountDetails.heading": "Tạo tài khoản của bạn",
     "accountDetails.intro": "Đây là yêu cầu bắt buộc. Tiếp tục tạo tài khoản của bạn trên {{ server_name }}. Bạn không thể thay đổi điều này sau.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Cảm ơn bạn",
     "authSuccess.mayClose": "Bây giờ bạn có thể đóng cửa sổ này và quay lại ứng dụng",
     "registrationSuccess.title": "Xác minh thành công",
-    "registrationSuccess.body": "Chúc mừng! Email của bạn đã được xác minh. Vui lòng quay lại ứng dụng để đăng nhập!",
+    "registrationSuccess.body": "Chúc mừng! Email của bạn đã được xác minh. Quay lại ứng dụng để tiếp tục.",
     "passwordResetConfirm.title": "Xác nhận đặt lại mật khẩu",
     "passwordResetConfirm.intro": "Bạn đã yêu cầu <strong>đặt lại mật khẩu tài khoản Pangea Chat</strong>. Nhấp vào liên kết bên dưới để xác nhận hành động này.",
     "passwordResetConfirm.disclaimer": "Nếu bạn không có ý định làm điều này, vui lòng đóng trang này và mật khẩu của bạn sẽ không được thay đổi.",

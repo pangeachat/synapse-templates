@@ -1,6 +1,6 @@
 {
     "@@locale": "it",
-    "@@last_modified": "2026-08-05 12:21:59.100007",
+    "@@last_modified": "2026-12-24 09:59:21.470040",
     "accountDetails.title": "Crea il tuo account",
     "accountDetails.heading": "Crea il tuo account",
     "accountDetails.intro": "Questo è obbligatorio. Continua per creare il tuo account su {{ server_name }}. Non potrai modificarlo in seguito.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Grazie",
     "authSuccess.mayClose": "Ora puoi chiudere questa finestra e tornare all'applicazione.",
     "registrationSuccess.title": "Verifica riuscita",
-    "registrationSuccess.body": "Congratulazioni! La tua email è stata verificata. Torna all'app per accedere!",
+    "registrationSuccess.body": "Congratulazioni! La tua email è stata verificata. Torna all'app per continuare.",
     "passwordResetConfirm.title": "Conferma reset password",
     "passwordResetConfirm.intro": "Hai richiesto di <strong>resettare la password del tuo account Pangea Chat</strong>. Clicca sul link qui sotto per confermare questa azione.",
     "passwordResetConfirm.disclaimer": "Se non intendevi farlo, chiudi questa pagina e la tua password non verrà modificata.",

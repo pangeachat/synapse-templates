@@ -1,6 +1,6 @@
 {
     "@@locale": "ar",
-    "@@last_modified": "2026-08-05 12:21:37.634429",
+    "@@last_modified": "2026-12-24 09:59:08.199078",
     "accountDetails.title": "أنشئ حسابك",
     "accountDetails.heading": "أنشئ حسابك",
     "accountDetails.intro": "هذا مطلوب. تابع لإنشاء حسابك على {{ server_name }}. لا يمكنك تغيير هذا لاحقًا.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "شكرًا لك",
     "authSuccess.mayClose": "يمكنك الآن إغلاق هذه النافذة والعودة إلى التطبيق",
     "registrationSuccess.title": "نجاح التحقق",
-    "registrationSuccess.body": "تهانينا! تم التحقق من بريدك الإلكتروني. يرجى العودة إلى التطبيق لتسجيل الدخول!",
+    "registrationSuccess.body": "تهانينا! تم التحقق من بريدك الإلكتروني. ارجع إلى التطبيق للمتابعة.",
     "passwordResetConfirm.title": "تأكيد إعادة تعيين كلمة المرور",
     "passwordResetConfirm.intro": "لقد طلبت <strong>إعادة تعيين كلمة مرور حسابك في Pangea Chat</strong>. انقر على الرابط أدناه لتأكيد هذا الإجراء.",
     "passwordResetConfirm.disclaimer": "إذا لم تكن تقصد القيام بذلك، يرجى إغلاق هذه الصفحة ولن يتم تغيير كلمة مرورك.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "mr",
-    "@@last_modified": "2026-08-05 12:22:12.308385",
+    "@@last_modified": "2026-12-24 09:59:27.683766",
     "accountDetails.title": "तुमचे खाते तयार करा",
     "accountDetails.heading": "तुमचे खाते तयार करा",
     "accountDetails.intro": "हे आवश्यक आहे. {{ server_name }} वर तुमचे खाते तयार करणे सुरू ठेवा. तुम्ही हे नंतर बदलू शकत नाही.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "धन्यवाद",
     "authSuccess.mayClose": "तुम्ही आता ही विंडो बंद करू शकता आणि ॲप्लिकेशनवर परत येऊ शकता",
     "registrationSuccess.title": "पडताळणी यशस्वी",
-    "registrationSuccess.body": "अभिनंदन! तुमचा ईमेल सत्यापित झाला आहे. कृपया साइन इन करण्यासाठी ॲपवर परत जा!",
+    "registrationSuccess.body": "अभिनंदन! तुमचा ईमेल सत्यापित झाला आहे. पुढे सुरू ठेवण्यासाठी अ‍ॅपवर परत जा.",
     "passwordResetConfirm.title": "पासवर्ड रीसेट पुष्टीकरण",
     "passwordResetConfirm.intro": "तुम्ही <strong>तुमचा Pangea Chat खाते पासवर्ड रीसेट करण्याची विनंती केली आहे</strong>. ही कृती निश्चित करण्यासाठी खालील लिंकवर क्लिक करा.",
     "passwordResetConfirm.disclaimer": "तुम्ही हे करू इच्छित नसल्यास, कृपया हे पृष्ठ बंद करा आणि तुमचा पासवर्ड बदलला जाणार नाही.",

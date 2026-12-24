@@ -1,6 +1,6 @@
 {
     "@@locale": "gd",
-    "@@last_modified": "2026-08-05 12:21:53.818339",
+    "@@last_modified": "2026-12-24 09:59:17.337822",
     "accountDetails.title": "Cruthaich do chunntas",
     "accountDetails.heading": "Cruthaich do chunntas",
     "accountDetails.intro": "Tha seo a dhìth. Lean air adhart gus do chunntas a chruthachadh air {{ server_name }}. Chan urrainn dhut seo atharrachadh nas fhaide air adhart.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Tapadh leat",
     "authSuccess.mayClose": "Faodaidh tu a-nis an uinneag seo a dhùnadh agus tilleadh chun an aplacaid",
     "registrationSuccess.title": "Dearbhadh soirbheachail",
-    "registrationSuccess.body": "Meal do naidheachd! Chaidh am post-d agad a dhearbhadh. Feuch an till thu chun an aplacaid gus logadh a-steach!",
+    "registrationSuccess.body": "Meal do naidheachd! Chaidh an seòladh puist-d agad a dhearbhadh. Till don aplacaid gus leantainn air adhart.",
     "passwordResetConfirm.title": "Dearbhadh ath-shuidheachadh facal-faire",
     "passwordResetConfirm.intro": "Tha thu air iarraidh <strong>facal-faire a' chunntais Pangea Chat agad ath-shuidheachadh</strong>. Briog air a' cheangal gu h-ìosal gus an gnìomh seo a dhearbhadh.",
     "passwordResetConfirm.disclaimer": "Mura robh thu an dùil seo a dhèanamh, feuch an dùin thu an duilleag seo agus cha tèid am facal-faire agad atharrachadh.",

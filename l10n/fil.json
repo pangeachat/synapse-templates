@@ -1,6 +1,6 @@
 {
     "@@locale": "fil",
-    "@@last_modified": "2026-08-05 12:21:46.435760",
+    "@@last_modified": "2026-12-24 09:59:15.829424",
     "accountDetails.title": "Gumawa ng iyong account",
     "accountDetails.heading": "Gumawa ng iyong account",
     "accountDetails.intro": "Ito ay kinakailangan. Magpatuloy upang gumawa ng iyong account sa {{ server_name }}. Hindi mo ito mababago sa ibang pagkakataon.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Salamat",
     "authSuccess.mayClose": "Maaari mo nang isara ang window na ito at bumalik sa application",
     "registrationSuccess.title": "Tagumpay ng Pagpapatunay",
-    "registrationSuccess.body": "Binabati kita! Na-verify na ang iyong email. Mangyaring bumalik sa app upang mag-sign in!",
+    "registrationSuccess.body": "Binabati ka! Na-verify na ang iyong email. Bumalik sa app para magpatuloy.",
     "passwordResetConfirm.title": "Kumpirmasyon ng pag-reset ng password",
     "passwordResetConfirm.intro": "Humiling ka na <strong>i-reset ang password ng iyong Pangea Chat account</strong>. I-click ang link sa ibaba upang kumpirmahin ang aksyon na ito.",
     "passwordResetConfirm.disclaimer": "Kung hindi mo ito sinasadya, mangyaring isara ang pahinang ito at hindi mababago ang iyong password.",

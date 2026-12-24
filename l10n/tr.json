@@ -1,6 +1,6 @@
 {
     "@@locale": "tr",
-    "@@last_modified": "2026-08-05 12:22:35.491071",
+    "@@last_modified": "2026-12-24 09:59:36.781750",
     "accountDetails.title": "Hesabınızı oluşturun",
     "accountDetails.heading": "Hesabınızı oluşturun",
     "accountDetails.intro": "Bu zorunludur. {{ server_name }} üzerinde hesabınızı oluşturmaya devam edin. Bunu daha sonra değiştiremezsiniz.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Teşekkür ederiz",
     "authSuccess.mayClose": "Şimdi bu pencereyi kapatıp uygulamaya geri dönebilirsiniz",
     "registrationSuccess.title": "Doğrulama Başarılı",
-    "registrationSuccess.body": "Tebrikler! E-postanız doğrulandı. Giriş yapmak için lütfen uygulamaya geri dönün!",
+    "registrationSuccess.body": "Tebrikler! E-postanız doğrulandı. Devam etmek için uygulamaya geri dönün.",
     "passwordResetConfirm.title": "Parola sıfırlama onayı",
     "passwordResetConfirm.intro": "<strong>Pangea Chat hesap parolanızı sıfırlama</strong> talebinde bulundunuz. Bu eylemi onaylamak için aşağıdaki bağlantıya tıklayın.",
     "passwordResetConfirm.disclaimer": "Bunu yapmak istemediyseniz, lütfen bu sayfayı kapatın ve parolanız değiştirilmeyecektir.",

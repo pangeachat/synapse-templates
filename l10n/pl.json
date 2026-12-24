@@ -1,6 +1,6 @@
 {
     "@@locale": "pl",
-    "@@last_modified": "2026-08-05 12:22:18.470663",
+    "@@last_modified": "2026-12-24 09:59:30.461208",
     "accountDetails.title": "Utwórz konto",
     "accountDetails.heading": "Utwórz konto",
     "accountDetails.intro": "To jest wymagane. Kontynuuj, aby utworzyć konto na {{ server_name }}. Nie możesz tego później zmienić.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Dziękujemy",
     "authSuccess.mayClose": "Możesz teraz zamknąć to okno i wrócić do aplikacji",
     "registrationSuccess.title": "Weryfikacja zakończona sukcesem",
-    "registrationSuccess.body": "Gratulacje! Twój e-mail został zweryfikowany. Wróć do aplikacji, aby się zalogować!",
+    "registrationSuccess.body": "Gratulacje! Twój adres e-mail został zweryfikowany. Wróć do aplikacji, aby kontynuować.",
     "passwordResetConfirm.title": "Potwierdzenie resetowania hasła",
     "passwordResetConfirm.intro": "Poproszono o <strong>zresetowanie hasła do konta Pangea Chat</strong>. Kliknij poniższy link, aby potwierdzić tę czynność.",
     "passwordResetConfirm.disclaimer": "Jeśli nie zamierzałeś tego zrobić, zamknij tę stronę, a Twoje hasło nie zostanie zmienione.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "fi",
-    "@@last_modified": "2026-08-05 12:21:46.436184",
+    "@@last_modified": "2026-12-24 09:59:14.787176",
     "accountDetails.title": "Luo tili",
     "accountDetails.heading": "Luo tili",
     "accountDetails.intro": "Tämä on pakollista. Jatka luodaksesi tilisi palvelussa {{ server_name }}. Et voi muuttaa tätä myöhemmin.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Kiitos",
     "authSuccess.mayClose": "Voit nyt sulkea tämän ikkunan ja palata sovellukseen",
     "registrationSuccess.title": "Vahvistus onnistui",
-    "registrationSuccess.body": "Onneksi olkoon! Sähköpostiosoitteesi on vahvistettu. Palaa sovellukseen kirjautuaksesi sisään!",
+    "registrationSuccess.body": "Onneksi olkoon! Sähköpostiosoitteesi on vahvistettu. Palaa takaisin sovellukseen jatkaaksesi.",
     "passwordResetConfirm.title": "Salasanan nollauksen vahvistus",
     "passwordResetConfirm.intro": "Olet pyytänyt <strong>nollata Pangea Chat -tilisi salasanan</strong>. Vahvista tämä toiminto napsauttamalla alla olevaa linkkiä.",
     "passwordResetConfirm.disclaimer": "Jos et tarkoittanut tehdä tätä, sulje tämä sivu, eikä salasanaasi muuteta.",

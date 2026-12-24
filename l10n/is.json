@@ -1,6 +1,6 @@
 {
     "@@locale": "is",
-    "@@last_modified": "2026-08-05 12:22:00.609779",
+    "@@last_modified": "2026-12-24 09:59:21.157800",
     "accountDetails.title": "Stofnaðu aðgang",
     "accountDetails.heading": "Stofnaðu aðgang",
     "accountDetails.intro": "Þetta er nauðsynlegt. Haltu áfram til að stofna aðgang á {{ server_name }}. Þú getur ekki breytt þessu síðar.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Takk fyrir",
     "authSuccess.mayClose": "Þú getur nú lokað þessum glugga og farið aftur í forritið",
     "registrationSuccess.title": "Staðfesting tókst",
-    "registrationSuccess.body": "Til hamingju! Tölvupósturinn þinn hefur verið staðfestur. Vinsamlegast farðu aftur í appið til að skrá þig inn!",
+    "registrationSuccess.body": "Til hamingju! Tölvupósturinn þinn hefur verið staðfestur. Farðu aftur í appið til að halda áfram.",
     "passwordResetConfirm.title": "Staðfesting á endurstillingu lykilorðs",
     "passwordResetConfirm.intro": "Þú hefur óskað eftir að <strong>endurstilla lykilorð Pangea Chat aðgangsins þíns</strong>. Smelltu á hlekkinn hér að neðan til að staðfesta þessa aðgerð.",
     "passwordResetConfirm.disclaimer": "Ef þú ætlaðir þér ekki að gera þetta, vinsamlegast lokaðu þessari síðu og lykilorðinu þínu verður ekki breytt.",

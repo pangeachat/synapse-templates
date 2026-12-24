@@ -1,6 +1,6 @@
 {
     "@@locale": "et",
-    "@@last_modified": "2026-08-05 12:21:45.839879",
+    "@@last_modified": "2026-12-24 09:59:15.941655",
     "accountDetails.title": "Loo oma konto",
     "accountDetails.heading": "Loo oma konto",
     "accountDetails.intro": "See on kohustuslik. Jätka konto loomist saidil {{ server_name }}. Sa ei saa seda hiljem muuta.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Aitäh",
     "authSuccess.mayClose": "Võid nüüd selle akna sulgeda ja rakendusse naasta",
     "registrationSuccess.title": "Kinnitamine õnnestus",
-    "registrationSuccess.body": "Õnnitleme! Sinu e-posti aadress on kinnitatud. Palun mine tagasi rakendusse sisse logimiseks!",
+    "registrationSuccess.body": "Õnnitleme! Teie e-posti aadress on kinnitatud. Jätkamiseks minge tagasi rakendusse.",
     "passwordResetConfirm.title": "Parooli lähtestamise kinnitus",
     "passwordResetConfirm.intro": "Oled taotlenud <strong>oma Pangea Chati konto parooli lähtestamist</strong>. Selle toimingu kinnitamiseks klõpsa alloleval lingil.",
     "passwordResetConfirm.disclaimer": "Kui sa ei soovinud seda teha, sulge see leht ja sinu parooli ei muudeta.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "pt",
-    "@@last_modified": "2026-08-05 12:22:20.077069",
+    "@@last_modified": "2026-12-24 09:59:31.160587",
     "accountDetails.title": "Crie sua conta",
     "accountDetails.heading": "Crie sua conta",
     "accountDetails.intro": "Isso é obrigatório. Continue para criar sua conta em {{ server_name }}. Você não poderá alterar isso mais tarde.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Obrigado(a)",
     "authSuccess.mayClose": "Você pode fechar esta janela e retornar ao aplicativo",
     "registrationSuccess.title": "Verificação de Sucesso",
-    "registrationSuccess.body": "Parabéns! Seu e-mail foi verificado. Por favor, volte ao aplicativo para fazer login!",
+    "registrationSuccess.body": "Parabéns! Seu e-mail foi verificado. Volte para o aplicativo para continuar.",
     "passwordResetConfirm.title": "Confirmação de redefinição de senha",
     "passwordResetConfirm.intro": "Você solicitou a <strong>redefinição da senha da sua conta Pangea Chat</strong>. Clique no link abaixo para confirmar esta ação.",
     "passwordResetConfirm.disclaimer": "Se você não pretendia fazer isso, feche esta página e sua senha não será alterada.",

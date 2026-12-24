@@ -1,6 +1,6 @@
 {
     "@@locale": "cs",
-    "@@last_modified": "2026-08-05 12:21:43.689167",
+    "@@last_modified": "2026-12-24 09:59:12.186800",
     "accountDetails.title": "Vytvořte si účet",
     "accountDetails.heading": "Vytvořte si účet",
     "accountDetails.intro": "Toto je povinné. Pokračujte ve vytváření účtu na {{ server_name }}. Později to nelze změnit.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Děkujeme",
     "authSuccess.mayClose": "Nyní můžete zavřít toto okno a vrátit se do aplikace",
     "registrationSuccess.title": "Ověření úspěšné",
-    "registrationSuccess.body": "Gratulujeme! Váš e-mail byl ověřen. Vraťte se prosím do aplikace a přihlaste se!",
+    "registrationSuccess.body": "Gratulujeme! Váš e-mail byl ověřen. Vraťte se do aplikace a pokračujte.",
     "passwordResetConfirm.title": "Potvrzení resetování hesla",
     "passwordResetConfirm.intro": "Požádali jste o <strong>resetování hesla k vašemu účtu Pangea Chat</strong>. Klikněte na odkaz níže pro potvrzení této akce.",
     "passwordResetConfirm.disclaimer": "Pokud jste to nechtěli udělat, zavřete tuto stránku a vaše heslo nebude změněno.",

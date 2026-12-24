@@ -1,6 +1,6 @@
 {
     "@@locale": "co",
-    "@@last_modified": "2026-08-05 12:21:38.876613",
+    "@@last_modified": "2026-12-24 09:59:11.912081",
     "accountDetails.title": "Crea u vostru contu",
     "accountDetails.heading": "Crea u vostru contu",
     "accountDetails.intro": "Questu hè ubligatoriu. Cuntinuate per creà u vostru contu nant'à {{ server_name }}. Ùn pudete micca cambià questu dopu.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Grazie",
     "authSuccess.mayClose": "Pudete avà chjude sta finestra è vultà à l'applicazione",
     "registrationSuccess.title": "Verificazione Successu",
-    "registrationSuccess.body": "Felicitazioni! U vostru email hè statu verificatu. Per piacè vultate à l'app per cunnettavvi!",
+    "registrationSuccess.body": "Felicitazione! U vostru email hè statu verificatu. Torna à l'app per cuntinuà.",
     "passwordResetConfirm.title": "Cunferma di resettore di a password",
     "passwordResetConfirm.intro": "Avete dumandatu di <strong>resettà a password di u vostru contu Pangea Chat</strong>. Cliccate nant'à u ligame quì sottu per cunfirmà sta azzione.",
     "passwordResetConfirm.disclaimer": "Sè vo ùn avete micca vulsutu fà questu, per piacè chjude sta pagina è a vostra password ùn serà micca cambiata.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "hu",
-    "@@last_modified": "2026-08-05 12:21:57.467133",
+    "@@last_modified": "2026-12-24 09:59:19.646150",
     "accountDetails.title": "Fiók létrehozása",
     "accountDetails.heading": "Fiók létrehozása",
     "accountDetails.intro": "Ez kötelező. Folytassa fiókja létrehozását a {{ server_name }} oldalon. Ezt később nem módosíthatja.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Köszönjük",
     "authSuccess.mayClose": "Most bezárhatja ezt az ablakot, és visszatérhet az alkalmazáshoz.",
     "registrationSuccess.title": "Sikeres ellenőrzés",
-    "registrationSuccess.body": "Gratulálunk! E-mail címe ellenőrizve lett. Kérjük, térjen vissza az alkalmazáshoz a bejelentkezéshez!",
+    "registrationSuccess.body": "Gratulálunk! E-mail címed ellenőrizve. Lépj vissza az alkalmazásba a folytatáshoz.",
     "passwordResetConfirm.title": "Jelszó-visszaállítás megerősítése",
     "passwordResetConfirm.intro": "Kérte <strong>Pangea Chat fiókjának jelszavának visszaállítását</strong>. Kattintson az alábbi linkre a művelet megerősítéséhez.",
     "passwordResetConfirm.disclaimer": "Ha nem szándékozta ezt tenni, kérjük, zárja be ezt az oldalt, és jelszava nem változik meg.",

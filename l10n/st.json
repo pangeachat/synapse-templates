@@ -1,6 +1,6 @@
 {
     "@@locale": "st",
-    "@@last_modified": "2026-08-05 12:22:29.952296",
+    "@@last_modified": "2026-12-24 09:59:34.301303",
     "accountDetails.title": "Theha akhaonto ya hao",
     "accountDetails.heading": "Theha akhaonto ya hao",
     "accountDetails.intro": "Sena sea hlokahala. Tswela pele ho theha akhaonto ya hao ho {{ server_name }}. O ke ke wa kgona ho fetola sena hamorao.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Ke a leboha",
     "authSuccess.mayClose": "Jwale o ka kwala fensetere ena mme wa kgutlela ho kopo",
     "registrationSuccess.title": "Netefatso e atlehile",
-    "registrationSuccess.body": "Dikeledi! Imeile ya hao e netefaditswe. Ka kopo kgutlela ho app ho kena!",
+    "registrationSuccess.body": "Kea u lebohela! Imeile ea hau e netefalitsoe. Khutlela ho app ho tsoela pele.",
     "passwordResetConfirm.title": "Netefatso ya ho seta botjha phasewete",
     "passwordResetConfirm.intro": "O kopile ho <strong>seta botjha phasewete ya akhaonto ya hao ya Pangea Chat</strong>. Tobetsa sehokelo se ka tlase ho netefatsa ketso ena.",
     "passwordResetConfirm.disclaimer": "Haeba o ne o sa ikemisetse ho etsa sena, ka kopo kwala leqephe lena mme phasewete ya hao e ke ke ya fetolwa.",

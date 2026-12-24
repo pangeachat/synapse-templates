@@ -1,6 +1,6 @@
 {
     "@@locale": "kri",
-    "@@last_modified": "2026-08-05 12:22:04.645709",
+    "@@last_modified": "2026-12-24 09:59:24.008776",
     "accountDetails.title": "Mek yu akount",
     "accountDetails.heading": "Mek yu akount",
     "accountDetails.intro": "Dis impɔtant. Kɔntinyu fɔ mek yu akount na {{ server_name }}. Yu nɔ go ebul chenj dis leta.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Tɛnki",
     "authSuccess.mayClose": "Yu kin kɔba dis windo naw ɛn go bak to di ap",
     "registrationSuccess.title": "Vɛrifikeshɔn wok",
-    "registrationSuccess.body": "Kɔngrachuleshɔn! Yu imel dɔn vɛrifay. Plis go bak to di ap fɔ lɔg in!",
+    "registrationSuccess.body": "Kɔngrachuleeshɔn! Yu imel dɔn veriifay. Go bak to di ap fɔ kɔntinyu.",
     "passwordResetConfirm.title": "Paswɔd risɛt kɔnfɔmeshɔn",
     "passwordResetConfirm.intro": "Yu dɔn rikwɛst fɔ <strong>risɛt yu Pangea Chat akount paswɔd</strong>. Klik di link dɔŋ de fɔ kɔnfɔm dis aksɔn.",
     "passwordResetConfirm.disclaimer": "If yu nɔ bin min fɔ du dis, plis kɔba dis pej ɛn yu paswɔd nɔ go chenj.",

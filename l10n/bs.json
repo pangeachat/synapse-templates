@@ -1,6 +1,6 @@
 {
     "@@locale": "bs",
-    "@@last_modified": "2026-08-05 12:21:38.022053",
+    "@@last_modified": "2026-12-24 09:59:08.509500",
     "accountDetails.title": "Kreirajte svoj račun",
     "accountDetails.heading": "Kreirajte svoj račun",
     "accountDetails.intro": "Ovo je obavezno. Nastavite s kreiranjem računa na {{ server_name }}. Ovo ne možete promijeniti kasnije.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Hvala vam",
     "authSuccess.mayClose": "Sada možete zatvoriti ovaj prozor i vratiti se u aplikaciju",
     "registrationSuccess.title": "Verifikacija uspješna",
-    "registrationSuccess.body": "Čestitamo! Vaša e-pošta je verifikovana. Molimo vratite se u aplikaciju da se prijavite!",
+    "registrationSuccess.body": "Čestitamo! Vaša e-pošta je potvrđena. Vratite se u aplikaciju za nastavak.",
     "passwordResetConfirm.title": "Potvrda resetovanja lozinke",
     "passwordResetConfirm.intro": "Zatražili ste <strong>resetovanje lozinke vašeg Pangea Chat računa</strong>. Kliknite na link ispod da potvrdite ovu radnju.",
     "passwordResetConfirm.disclaimer": "Ako niste namjeravali ovo učiniti, molimo zatvorite ovu stranicu i vaša lozinka neće biti promijenjena.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "fa",
-    "@@last_modified": "2026-08-05 12:21:46.077295",
+    "@@last_modified": "2026-12-24 09:59:14.471820",
     "accountDetails.title": "حساب کاربری خود را بسازید",
     "accountDetails.heading": "حساب کاربری خود را بسازید",
     "accountDetails.intro": "این مورد الزامی است. برای ساخت حساب کاربری خود در {{ server_name }} ادامه دهید. بعداً نمی‌توانید این را تغییر دهید.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "متشکریم",
     "authSuccess.mayClose": "اکنون می‌توانید این پنجره را ببندید و به برنامه بازگردید",
     "registrationSuccess.title": "تأیید موفقیت‌آمیز",
-    "registrationSuccess.body": "تبریک می‌گوییم! ایمیل شما تأیید شد. لطفاً برای ورود به برنامه بازگردید!",
+    "registrationSuccess.body": "تبریک می‌گوییم! ایمیل شما تأیید شد. برای ادامه به برنامه بازگردید.",
     "passwordResetConfirm.title": "تأیید بازنشانی رمز عبور",
     "passwordResetConfirm.intro": "شما درخواست <strong>بازنشانی رمز عبور حساب Pangea Chat</strong> خود را داده‌اید. برای تأیید این اقدام، روی لینک زیر کلیک کنید.",
     "passwordResetConfirm.disclaimer": "اگر قصد انجام این کار را نداشتید، لطفاً این صفحه را ببندید و رمز عبور شما تغییر نخواهد کرد.",

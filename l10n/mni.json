@@ -1,6 +1,6 @@
 {
     "@@locale": "mni",
-    "@@last_modified": "2026-08-05 12:22:24.100635",
+    "@@last_modified": "2026-12-24 09:59:27.907878",
     "accountDetails.title": "ꯑꯀꯥꯎꯟꯠ ꯁꯦꯝꯃꯨ",
     "accountDetails.heading": "ꯑꯀꯥꯎꯟꯠ ꯁꯦꯝꯃꯨ",
     "accountDetails.intro": "ꯃꯁꯤ ꯃꯔꯨꯑꯣꯏꯕꯅꯤ꯫ {{ server_name }} ꯗꯥ ꯅꯍꯥꯛꯀꯤ ꯑꯀꯥꯎꯟꯠ ꯁꯦꯝꯅꯕꯥ ꯆꯠꯊꯣꯛꯎ꯫ ꯅꯍꯥꯛꯅꯥ ꯃꯁꯤ ꯃꯇꯨꯡꯗꯥ ꯍꯣꯡꯗꯣꯛ ꯉꯃꯔꯣꯏ꯫",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "ꯊꯥꯒꯠꯆꯔꯤ",
     "authSuccess.mayClose": "ꯅꯍꯥꯛꯅꯥ ꯍꯧꯖꯤꯛ ꯋꯤꯟꯗꯣ ꯑꯁꯤ ꯀꯨꯞꯊꯣꯛꯂꯒꯥ ꯑꯦꯞꯄ꯭ꯂꯤꯀꯦꯁꯟꯗꯥ ꯍꯟꯅꯥ ꯆꯠꯄꯥ ꯌꯥꯏ",
     "registrationSuccess.title": "ꯚꯦꯔꯤꯐꯤꯀꯦꯁꯟ ꯃꯥꯏꯄꯥꯛꯈ꯭ꯔꯦ",
-    "registrationSuccess.body": "ꯀꯨꯟꯒ꯭ꯔꯦꯇꯨꯂꯦꯁꯟꯁ! ꯅꯍꯥꯛꯀꯤ ꯏꯃꯦꯜ ꯚꯦꯔꯤꯐꯥꯏ ꯇꯧꯈ꯭ꯔꯦ꯫ ꯂꯣꯒ ꯏꯟ ꯇꯧꯅꯕꯥ ꯑꯦꯞꯄꯇꯥ ꯍꯟꯅꯥ ꯆꯠꯂꯨ!",
+    "registrationSuccess.body": "ꯀꯨꯟꯒ꯭ꯔꯦꯇꯨꯂꯦꯁꯟꯁ! ꯅꯍꯥꯛꯀꯤ ꯏꯃꯦꯜ ꯚꯦꯔꯤꯐꯥꯏ ꯇꯧꯈ꯭ꯔꯦ꯫ ꯃꯈꯥ ꯇꯥꯅꯥ ꯆꯠꯊꯅꯕꯥ ꯑꯦꯞꯄꯇꯥ ꯍꯟꯅꯥ ꯆꯠꯂꯨ꯫",
     "passwordResetConfirm.title": "ꯄꯥꯁꯋꯣꯔꯗ ꯔꯤꯁꯦꯠ ꯀꯟꯐꯔꯃꯦꯁꯟ",
     "passwordResetConfirm.intro": "ꯅꯍꯥꯛꯅꯥ <strong>ꯅꯍꯥꯛꯀꯤ Pangea Chat ꯑꯀꯥꯎꯟꯠ ꯄꯥꯁꯋꯣꯔꯗ ꯔꯤꯁꯦꯠ ꯇꯧꯅꯕꯥ</strong> ꯍꯥꯌꯖꯔꯝꯃꯤ꯫ ꯃꯁꯤꯒꯤ ꯊꯕꯛ ꯑꯁꯤ ꯀꯟꯐꯔꯝ ꯇꯧꯅꯕꯥ ꯃꯈꯥꯗꯥ ꯄꯤꯔꯤꯕꯥ ꯂꯤꯡꯛ ꯑꯁꯤ ꯀ꯭ꯂꯤꯛ ꯇꯧ꯫",
     "passwordResetConfirm.disclaimer": "ꯅꯍꯥꯛꯅꯥ ꯃꯁꯤ ꯇꯧꯅꯕꯥ ꯍꯥꯌꯗꯕꯥ ꯑꯣꯏꯔꯕꯗꯤ, ꯄꯦꯖ ꯑꯁꯤ ꯀꯨꯞꯊꯣꯛꯎ ꯑꯃꯁꯨꯡ ꯅꯍꯥꯛꯀꯤ ꯄꯥꯁꯋꯣꯔꯗ ꯑꯁꯤ ꯍꯣꯡꯗꯣꯛꯂꯣꯏ꯫",

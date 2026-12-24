@@ -1,6 +1,6 @@
 {
     "@@locale": "ug",
-    "@@last_modified": "2026-08-05 12:22:40.802555",
+    "@@last_modified": "2026-12-24 09:59:37.284608",
     "accountDetails.title": "ھېساباتىڭىزنى قۇرۇڭ",
     "accountDetails.heading": "ھېساباتىڭىزنى قۇرۇڭ",
     "accountDetails.intro": "بۇ تەلەپ قىلىنىدۇ. {{ server_name }} دا ھېساباتىڭىزنى قۇرۇشنى داۋاملاشتۇرۇڭ. بۇنى كېيىن ئۆزگەرتەلمەيسىز.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "رەھمەت",
     "authSuccess.mayClose": "ئەمدى بۇ كۆزنەكنى تاقاپ ئەپكە قايتسىڭىز بولىدۇ",
     "registrationSuccess.title": "دەلىللەش مۇۋەپپەقىيەتلىك",
-    "registrationSuccess.body": "تەبرىكلەيمىز! ئېلخېتىڭىز دەلىللەندى. كىرىش ئۈچۈن ئەپكە قايتىڭ!",
+    "registrationSuccess.body": "تەبرىكلەيمىز! ئېلخەت ئادرېسىڭىز دەلىللەندى. داۋاملاشتۇرۇش ئۈچۈن ئەپكە قايتىڭ.",
     "passwordResetConfirm.title": "پارول ئەسلىگە كەلتۈرۈشنى جەزملەشتۈرۈش",
     "passwordResetConfirm.intro": "سىز <strong>Pangea Chat ھېساباتىڭىزنىڭ پارولىنى ئەسلىگە كەلتۈرۈشنى</strong> تەلەپ قىلدىڭىز. بۇ ھەرىكەتنى جەزملەشتۈرۈش ئۈچۈن تۆۋەندىكى ئۇلىنىشنى بېسىڭ.",
     "passwordResetConfirm.disclaimer": "ئەگەر سىز بۇنى قىلماقچى بولمىغان بولسىڭىز، بۇ بەتنى تاقاڭ ھەمدە پارولىڭىز ئۆزگەرتىلمەيدۇ.",

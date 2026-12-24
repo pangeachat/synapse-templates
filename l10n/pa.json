@@ -1,6 +1,6 @@
 {
     "@@locale": "pa",
-    "@@last_modified": "2026-08-05 12:22:20.076697",
+    "@@last_modified": "2026-12-24 09:59:30.629207",
     "accountDetails.title": "ਆਪਣਾ ਖਾਤਾ ਬਣਾਓ",
     "accountDetails.heading": "ਆਪਣਾ ਖਾਤਾ ਬਣਾਓ",
     "accountDetails.intro": "ਇਹ ਜ਼ਰੂਰੀ ਹੈ। {{ server_name }} 'ਤੇ ਆਪਣਾ ਖਾਤਾ ਬਣਾਉਣ ਲਈ ਜਾਰੀ ਰੱਖੋ। ਤੁਸੀਂ ਇਸਨੂੰ ਬਾਅਦ ਵਿੱਚ ਨਹੀਂ ਬਦਲ ਸਕਦੇ।",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "ਧੰਨਵਾਦ",
     "authSuccess.mayClose": "ਤੁਸੀਂ ਹੁਣ ਇਸ ਵਿੰਡੋ ਨੂੰ ਬੰਦ ਕਰ ਸਕਦੇ ਹੋ ਅਤੇ ਐਪਲੀਕੇਸ਼ਨ 'ਤੇ ਵਾਪਸ ਜਾ ਸਕਦੇ ਹੋ",
     "registrationSuccess.title": "ਪੁਸ਼ਟੀਕਰਨ ਸਫਲਤਾ",
-    "registrationSuccess.body": "ਵਧਾਈਆਂ! ਤੁਹਾਡੀ ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ​​ਗਈ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਸਾਈਨ ਇਨ ਕਰਨ ਲਈ ਐਪ 'ਤੇ ਵਾਪਸ ਜਾਓ!",
+    "registrationSuccess.body": "ਵਧਾਈਆਂ! ਤੁਹਾਡੀ ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ ਹੈ। ਜਾਰੀ ਰੱਖਣ ਲਈ ਐਪ 'ਤੇ ਵਾਪਸ ਜਾਓ।",
     "passwordResetConfirm.title": "ਪਾਸਵਰਡ ਰੀਸੈਟ ਪੁਸ਼ਟੀਕਰਨ",
     "passwordResetConfirm.intro": "ਤੁਸੀਂ <strong>ਆਪਣੇ Pangea Chat ਖਾਤੇ ਦਾ ਪਾਸਵਰਡ ਰੀਸੈਟ ਕਰਨ</strong> ਦੀ ਬੇਨਤੀ ਕੀਤੀ ਹੈ। ਇਸ ਕਾਰਵਾਈ ਦੀ ਪੁਸ਼ਟੀ ਕਰਨ ਲਈ ਹੇਠਾਂ ਦਿੱਤੇ ਲਿੰਕ 'ਤੇ ਕਲਿੱਕ ਕਰੋ।",
     "passwordResetConfirm.disclaimer": "ਜੇਕਰ ਤੁਸੀਂ ਅਜਿਹਾ ਨਹੀਂ ਕਰਨਾ ਚਾਹੁੰਦੇ ਸੀ, ਤਾਂ ਕਿਰਪਾ ਕਰਕੇ ਇਸ ਪੰਨੇ ਨੂੰ ਬੰਦ ਕਰੋ ਅਤੇ ਤੁਹਾਡਾ ਪਾਸਵਰਡ ਨਹੀਂ ਬਦਲਿਆ ਜਾਵੇਗਾ।",

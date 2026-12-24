@@ -1,6 +1,6 @@
 {
     "@@locale": "mi",
-    "@@last_modified": "2026-08-05 12:22:11.286136",
+    "@@last_modified": "2026-12-24 09:59:25.633529",
     "accountDetails.title": "Waihangahia tō pūkete",
     "accountDetails.heading": "Waihangahia tō pūkete",
     "accountDetails.intro": "E hiahiatia ana tēnei. Haere tonu ki te waihanga i tō pūkete ki {{ server_name }}. Kāore e taea te whakarereke i tēnei ā muri ake.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Ngā mihi",
     "authSuccess.mayClose": "Ka taea e koe te kati i tēnei matapihi, ka hoki ki te tono",
     "registrationSuccess.title": "Kua angitu te whakamana",
-    "registrationSuccess.body": "Kia ora! Kua whakamana tō īmēra. Tēnā hoki ki te taupānga ki te takiuru!",
+    "registrationSuccess.body": "Kia ora! Kua whakatuturutia tō īmēra. Hoki atu ki te taupānga ki te haere tonu.",
     "passwordResetConfirm.title": "Whakamana tautuhi kupuhipa",
     "passwordResetConfirm.intro": "Kua tono koe ki te <strong>tautuhi anō i tō kupuhipa pūkete Pangea Chat</strong>. Pāwhiritia te hononga i raro nei ki te whakamana i tēnei mahi.",
     "passwordResetConfirm.disclaimer": "Mēnā kāore koe i te hiahia ki te mahi i tēnei, tēnā katia tēnei whārangi, ā, e kore tō kupuhipa e rerekē.",

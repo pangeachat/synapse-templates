@@ -1,6 +1,6 @@
 {
     "@@locale": "yo",
-    "@@last_modified": "2026-08-05 12:22:40.353249",
+    "@@last_modified": "2026-12-24 09:59:39.335330",
     "accountDetails.title": "Ṣẹda akọọlẹ rẹ",
     "accountDetails.heading": "Ṣẹda akọọlẹ rẹ",
     "accountDetails.intro": "Eyi jẹ dandan. Tẹsiwaju lati ṣẹda akọọlẹ rẹ lori {{ server_name }}. O ko le yi eyi pada nigbamii.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "O ṣeun",
     "authSuccess.mayClose": "O le pa window yii ni bayi ki o pada si ohun elo",
     "registrationSuccess.title": "Ijẹrisi Aṣeyọri",
-    "registrationSuccess.body": "Oriire! Imeeli rẹ ti jẹrisi. Jọwọ pada si ohun elo lati wọle!",
+    "registrationSuccess.body": "Oriire! A ti fidi imeeli rẹ mulẹ. Pada si ohun elo lati tẹsiwaju.",
     "passwordResetConfirm.title": "Ijẹrisi atunto ọrọ igbaniwọle",
     "passwordResetConfirm.intro": "O ti beere lati <strong>tunto ọrọ igbaniwọle akọọlẹ Pangea Chat rẹ</strong>. Tẹ ọna asopọ ni isalẹ lati jẹrisi iṣe yii.",
     "passwordResetConfirm.disclaimer": "Ti o ko ba tumọ si lati ṣe eyi, jọwọ pa oju-iwe yii ati pe ọrọ igbaniwọle rẹ kii yoo yipada.",

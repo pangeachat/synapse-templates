@@ -1,6 +1,6 @@
 {
     "@@locale": "ga",
-    "@@last_modified": "2026-08-05 12:21:53.260419",
+    "@@last_modified": "2026-12-24 09:59:16.656290",
     "accountDetails.title": "Cruthaigh do chuntas",
     "accountDetails.heading": "Cruthaigh do chuntas",
     "accountDetails.intro": "Tá sé seo riachtanach. Lean ar aghaidh chun do chuntas a chruthú ar {{ server_name }}. Ní féidir leat é seo a athrú níos déanaí.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Go raibh maith agat",
     "authSuccess.mayClose": "Is féidir leat an fhuinneog seo a dhúnadh anois agus filleadh ar an bhfeidhmchlár",
     "registrationSuccess.title": "D'éirigh leis an bhfíorú",
-    "registrationSuccess.body": "Comhghairdeas! Tá do ríomhphost fíoraithe. Téigh ar ais chuig an aip chun síniú isteach!",
+    "registrationSuccess.body": "Comhghairdeas! Tá do ríomhphost fíoraithe. Fill ar an aip chun leanúint ar aghaidh.",
     "passwordResetConfirm.title": "Deimhniú athshocraithe pasfhocail",
     "passwordResetConfirm.intro": "D'iarr tú <strong>do phasfhocal cuntais Pangea Chat a athshocrú</strong>. Cliceáil ar an nasc thíos chun an gníomh seo a dhearbhú.",
     "passwordResetConfirm.disclaimer": "Mura raibh sé ar intinn agat é seo a dhéanamh, dún an leathanach seo le do thoil agus ní athrófar do phasfhocal.",

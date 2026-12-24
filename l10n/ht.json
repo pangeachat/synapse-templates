@@ -1,6 +1,6 @@
 {
     "@@locale": "ht",
-    "@@last_modified": "2026-08-05 12:21:56.035886",
+    "@@last_modified": "2026-12-24 09:59:19.272849",
     "accountDetails.title": "Kreye kont ou",
     "accountDetails.heading": "Kreye kont ou",
     "accountDetails.intro": "Sa a obligatwa. Kontinye pou kreye kont ou sou {{ server_name }}. Ou pa ka chanje sa pita.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Mèsi",
     "authSuccess.mayClose": "Ou ka kounye a fèmen fenèt sa a epi retounen nan aplikasyon an",
     "registrationSuccess.title": "Verifikasyon Siksè",
-    "registrationSuccess.body": "Felicitasyon! Imel ou a te verifye. Tanpri retounen nan aplikasyon an pou konekte!",
+    "registrationSuccess.body": "Felisitasyon! Imèl ou a te verifye. Retounen nan aplikasyon an pou kontinye.",
     "passwordResetConfirm.title": "Konfimasyon reset modpas",
     "passwordResetConfirm.intro": "Ou te mande pou <strong>reset modpas kont Pangea Chat ou</strong>. Klike sou lyen ki anba a pou konfime aksyon sa a.",
     "passwordResetConfirm.disclaimer": "Si ou pa t gen entansyon fè sa, tanpri fèmen paj sa a epi modpas ou p ap chanje.",

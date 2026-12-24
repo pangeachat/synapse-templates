@@ -1,6 +1,6 @@
 {
     "@@locale": "az",
-    "@@last_modified": "2026-08-05 12:21:39.791411",
+    "@@last_modified": "2026-12-24 09:59:08.250375",
     "accountDetails.title": "Hesabınızı yaradın",
     "accountDetails.heading": "Hesabınızı yaradın",
     "accountDetails.intro": "Bu tələb olunur. {{ server_name }} üzərində hesabınızı yaratmağa davam edin. Bunu daha sonra dəyişə bilməzsiniz.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Təşəkkür edirik",
     "authSuccess.mayClose": "İndi bu pəncərəni bağlayıb tətbiqə qayıda bilərsiniz",
     "registrationSuccess.title": "Doğrulama Uğurlu",
-    "registrationSuccess.body": "Təbriklər! E-poçtunuz təsdiqləndi. Zəhmət olmasa, daxil olmaq üçün tətbiqə qayıdın!",
+    "registrationSuccess.body": "Təbriklər! E-poçtunuz təsdiqləndi. Davam etmək üçün tətbiqə qayıdın.",
     "passwordResetConfirm.title": "Şifrə sıfırlama təsdiqi",
     "passwordResetConfirm.intro": "Siz <strong>Pangea Chat hesabınızın şifrəsini sıfırlamaq</strong> üçün sorğu göndərmisiniz. Bu əməliyyatı təsdiqləmək üçün aşağıdakı linkə klikləyin.",
     "passwordResetConfirm.disclaimer": "Əgər bunu etmək niyyətində deyildinizsə, zəhmət olmasa, bu səhifəni bağlayın və şifrəniz dəyişdirilməyəcək.",

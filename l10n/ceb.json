@@ -1,6 +1,6 @@
 {
     "@@locale": "ceb",
-    "@@last_modified": "2026-08-05 12:21:38.659941",
+    "@@last_modified": "2026-12-24 09:59:11.660411",
     "accountDetails.title": "Paghimo sa imong account",
     "accountDetails.heading": "Paghimo sa imong account",
     "accountDetails.intro": "Kini gikinahanglan. Padayon sa paghimo sa imong account sa {{ server_name }}. Dili nimo kini mausab sa ulahi.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Salamat",
     "authSuccess.mayClose": "Mahimo na nimo isira kini nga bintana ug mobalik sa aplikasyon",
     "registrationSuccess.title": "Malampuson ang Pag-verify",
-    "registrationSuccess.body": "Pahalipay! Na-verify na ang imong email. Palihug balik sa app aron mag-sign in!",
+    "registrationSuccess.body": "Pahalipay! Napamatud-an na ang imong email. Balik sa app aron makapadayon.",
     "passwordResetConfirm.title": "Kompirmasyon sa pag-reset sa password",
     "passwordResetConfirm.intro": "Nangayo ka og <strong>pag-reset sa password sa imong Pangea Chat account</strong>. I-klik ang link sa ubos aron kumpirmahon kini nga aksyon.",
     "passwordResetConfirm.disclaimer": "Kung wala nimo tuyoa kini, palihug isira kini nga panid ug dili mausab ang imong password.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "sn",
-    "@@last_modified": "2026-08-05 12:22:28.582030",
+    "@@last_modified": "2026-12-24 09:59:33.896716",
     "accountDetails.title": "Gadzira account yako",
     "accountDetails.heading": "Gadzira account yako",
     "accountDetails.intro": "Izvi zvinodiwa. Enderera mberi kugadzira account yako pa {{ server_name }}. Hauzokwanisi kuchinja izvi gare gare.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Ndatenda",
     "authSuccess.mayClose": "Iwe unogona ikozvino kuvhara hwindo iri uye kudzokera kune application",
     "registrationSuccess.title": "Kusimbisa Kwabudirira",
-    "registrationSuccess.body": "Makorokoto! Email yako yasimbiswa. Ndapota dzokera kuapp kuti upinde!",
+    "registrationSuccess.body": "Makorokoto! Email yenyu yasimbiswa. Dzokerai kuapp kuti muenderere mberi.",
     "passwordResetConfirm.title": "Kusimbisa kugadzirisa password",
     "passwordResetConfirm.intro": "Wakakumbira <strong>kugadzirisa password yeaccount yako yePangea Chat</strong>. Dzvanya link iri pazasi kuti usimbise chiito ichi.",
     "passwordResetConfirm.disclaimer": "Kana usina kuda kuita izvi, ndapota vhara peji ino uye password yako haizochinjwi.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "lt",
-    "@@last_modified": "2026-08-05 12:22:08.211941",
+    "@@last_modified": "2026-12-24 09:59:24.932149",
     "accountDetails.title": "Sukurkite paskyrą",
     "accountDetails.heading": "Sukurkite paskyrą",
     "accountDetails.intro": "Tai privaloma. Tęskite paskyros kūrimą {{ server_name }} serveryje. Vėliau negalėsite to pakeisti.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Ačiū",
     "authSuccess.mayClose": "Dabar galite uždaryti šį langą ir grįžti į programą",
     "registrationSuccess.title": "Patvirtinimas sėkmingas",
-    "registrationSuccess.body": "Sveikiname! Jūsų el. paštas patvirtintas. Grįžkite į programą, kad prisijungtumėte!",
+    "registrationSuccess.body": "Sveikiname! Jūsų el. paštas patvirtintas. Grįžkite į programėlę ir tęskite.",
     "passwordResetConfirm.title": "Slaptažodžio nustatymo iš naujo patvirtinimas",
     "passwordResetConfirm.intro": "Jūs paprašėte <strong>iš naujo nustatyti savo Pangea Chat paskyros slaptažodį</strong>. Spustelėkite žemiau esančią nuorodą, kad patvirtintumėte šį veiksmą.",
     "passwordResetConfirm.disclaimer": "Jei nenorėjote to daryti, uždarykite šį puslapį ir jūsų slaptažodis nebus pakeistas.",

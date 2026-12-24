@@ -1,6 +1,6 @@
 {
     "@@locale": "su",
-    "@@last_modified": "2026-08-05 12:22:28.608659",
+    "@@last_modified": "2026-12-24 09:59:34.527560",
     "accountDetails.title": "Jieun akun anjeun",
     "accountDetails.heading": "Jieun akun anjeun",
     "accountDetails.intro": "Ieu wajib. Teraskeun pikeun nyieun akun anjeun dina {{ server_name }}. Anjeun moal tiasa ngarobih ieu engké.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Hatur nuhun",
     "authSuccess.mayClose": "Anjeun ayeuna tiasa nutup jandela ieu sareng balik deui ka aplikasi",
     "registrationSuccess.title": "Verifikasi Sukses",
-    "registrationSuccess.body": "Wilujeng! Email anjeun parantos diverifikasi. Punten balik deui ka aplikasi pikeun asup!",
+    "registrationSuccess.body": "Wilujeng! Email anjeun parantos diverifikasi. Balik deui ka aplikasi pikeun neraskeun.",
     "passwordResetConfirm.title": "Konfirmasi reset sandi",
     "passwordResetConfirm.intro": "Anjeun parantos nyuhunkeun pikeun <strong>reset sandi akun Pangea Chat anjeun</strong>. Klik tautan di handap pikeun ngonfirmasi tindakan ieu.",
     "passwordResetConfirm.disclaimer": "Upami anjeun henteu ngahaja ngalakukeun ieu, punten tutup halaman ieu sareng sandi anjeun moal dirobih.",

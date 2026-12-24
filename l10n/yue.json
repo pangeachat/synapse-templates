@@ -1,6 +1,6 @@
 {
     "@@locale": "yue",
-    "@@last_modified": "2026-08-05 12:22:38.044601",
+    "@@last_modified": "2026-12-24 09:59:39.512247",
     "accountDetails.title": "建立你的帳戶",
     "accountDetails.heading": "建立你的帳戶",
     "accountDetails.intro": "這是必需的。繼續在 {{ server_name }} 建立你的帳戶。你之後不能更改。",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "謝謝你",
     "authSuccess.mayClose": "你現在可以關閉此視窗並返回應用程式",
     "registrationSuccess.title": "驗證成功",
-    "registrationSuccess.body": "恭喜！你的電子郵件已驗證。請返回應用程式登入！",
+    "registrationSuccess.body": "恭喜！您的電郵已驗證。請返回應用程式繼續。",
     "passwordResetConfirm.title": "重設密碼確認",
     "passwordResetConfirm.intro": "你已請求<strong>重設你的 Pangea Chat 帳戶密碼</strong>。點擊下面的連結以確認此操作。",
     "passwordResetConfirm.disclaimer": "如果你無意這樣做，請關閉此頁面，你的密碼將不會被更改。",

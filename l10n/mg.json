@@ -1,6 +1,6 @@
 {
     "@@locale": "mg",
-    "@@last_modified": "2026-08-05 12:22:11.875288",
+    "@@last_modified": "2026-12-24 09:59:25.436477",
     "accountDetails.title": "Mamorona kaonty",
     "accountDetails.heading": "Mamorona kaonty",
     "accountDetails.intro": "Tsy maintsy atao ity. Tohizo ny famoronana kaontinao ao amin'ny {{ server_name }}. Tsy afaka manova izany ianao any aoriana.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Misaotra anao",
     "authSuccess.mayClose": "Afaka manidy ity varavarankely ity ianao izao ary miverina amin'ny fampiharana",
     "registrationSuccess.title": "Fanamarinana nahomby",
-    "registrationSuccess.body": "Arahabaina! Voamarina ny mailakao. Miverena any amin'ny fampiharana mba hiditra!",
+    "registrationSuccess.body": "Arahabaina! Voamarina ny mailakao. Miverena amin'ny fampiharana mba hanohy.",
     "passwordResetConfirm.title": "Fanamarinana famerenana tenimiafina",
     "passwordResetConfirm.intro": "Nangataka ny <strong>hamerina ny tenimiafin'ny kaontinao Pangea Chat</strong> ianao. Tsindrio ny rohy eto ambany mba hanamafisana ity hetsika ity.",
     "passwordResetConfirm.disclaimer": "Raha tsy nikasa hanao izany ianao, azafady akatony ity pejy ity ary tsy hovaina ny tenimiafinao.",

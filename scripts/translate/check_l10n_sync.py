@@ -73,7 +73,8 @@ def main() -> None:
         print(
             f"::warning title=Translations may be stale::{len(stale)} locale(s) still hold "
             f"the previous translation for {len(value_changed)} changed key(s) ({pairs} pairs). "
-            f"Consider re-translating with scripts/translate/translate_gemini.py."
+            f"Consider re-translating with `uv run scripts/translate/backfill_l10n.py "
+            f"--keys {','.join(sorted(value_changed))}`."
         )
 
     if untranslated:

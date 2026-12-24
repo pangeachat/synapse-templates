@@ -1,6 +1,6 @@
 {
     "@@locale": "ms",
-    "@@last_modified": "2026-08-05 12:22:13.409534",
+    "@@last_modified": "2026-12-24 09:59:27.649584",
     "accountDetails.title": "Cipta akaun anda",
     "accountDetails.heading": "Cipta akaun anda",
     "accountDetails.intro": "Ini diperlukan. Teruskan untuk mencipta akaun anda di {{ server_name }}. Anda tidak boleh menukar ini kemudian.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Terima kasih",
     "authSuccess.mayClose": "Anda kini boleh menutup tetingkap ini dan kembali ke aplikasi",
     "registrationSuccess.title": "Pengesahan Berjaya",
-    "registrationSuccess.body": "Tahniah! E-mel anda telah disahkan. Sila kembali ke aplikasi untuk log masuk!",
+    "registrationSuccess.body": "Tahniah! E-mel anda telah disahkan. Kembali ke aplikasi untuk meneruskan.",
     "passwordResetConfirm.title": "Pengesahan penetapan semula kata laluan",
     "passwordResetConfirm.intro": "Anda telah meminta untuk <strong>menetapkan semula kata laluan akaun Pangea Chat anda</strong>. Klik pautan di bawah untuk mengesahkan tindakan ini.",
     "passwordResetConfirm.disclaimer": "Jika anda tidak bermaksud untuk melakukan ini, sila tutup halaman ini dan kata laluan anda tidak akan diubah.",

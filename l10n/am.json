@@ -1,6 +1,6 @@
 {
     "@@locale": "am",
-    "@@last_modified": "2026-08-05 12:21:40.176841",
+    "@@last_modified": "2026-12-24 09:59:08.702891",
     "accountDetails.title": "መለያዎን ይፍጠሩ",
     "accountDetails.heading": "መለያዎን ይፍጠሩ",
     "accountDetails.intro": "ይህ ያስፈልጋል። በ{{ server_name }} ላይ መለያዎን ለመፍጠር ይቀጥሉ። ይህን በኋላ መቀየር አይችሉም።",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "እናመሰግናለን",
     "authSuccess.mayClose": "አሁን ይህን መስኮት ዘግተው ወደ መተግበሪያው መመለስ ይችላሉ።",
     "registrationSuccess.title": "ማረጋገጥ ተሳክቷል",
-    "registrationSuccess.body": "እንኳን ደስ አለዎት! ኢሜልዎ ተረጋግጧል። እባክዎ ለመግባት ወደ መተግበሪያው ይመለሱ!",
+    "registrationSuccess.body": "እንኳን ደስ አለዎት! ኢሜልዎ ተረጋግጧል። ለመቀጠል ወደ መተግበሪያው ይመለሱ።",
     "passwordResetConfirm.title": "የይለፍ ቃል ዳግም ማስጀመር ማረጋገጫ",
     "passwordResetConfirm.intro": "የእርስዎን የ Pangea Chat መለያ <strong>የይለፍ ቃል ዳግም ለማስጀመር</strong> ጠይቀዋል። ይህን ድርጊት ለማረጋገጥ ከታች ያለውን ሊንክ ይጫኑ።",
     "passwordResetConfirm.disclaimer": "ይህን ለማድረግ ካልፈለጉ፣ እባክዎ ይህን ገጽ ይዝጉ እና የይለፍ ቃልዎ አይቀየርም።",

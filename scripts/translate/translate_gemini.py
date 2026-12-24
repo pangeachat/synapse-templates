@@ -17,7 +17,8 @@ API-key path (its prepaid pool depletes silently). Set:
 
 Usage:
   uv run scripts/translate/translate_gemini.py --lang pt --name Portuguese
-  # optional: --l10n <dir> (default l10n), --limit N (smoke test), --dry
+  # optional: --l10n <dir> (default l10n), --limit N (smoke test), --dry,
+  # --keys k1,k2 (re-translate only these keys, keeping the locale's other values)
 Re-run the emitter afterwards: uv run scripts/translate/emit_l10n.py
 """
 
@@ -247,6 +248,10 @@ def main() -> None:
     ap.add_argument("--name", help="prompt language name; omit to resolve from the CMS language list")
     ap.add_argument("--cms-url", default=CMS_LANGUAGES_URL, help="CMS languages endpoint for name resolution")
     ap.add_argument("--l10n", default="l10n", help="catalog dir (default l10n)")
+    ap.add_argument(
+        "--keys", default="",
+        help="comma-separated keys to re-translate in an existing catalog; every other value is kept",
+    )
     ap.add_argument("--limit", type=int, default=0, help="translate only first N keys (smoke test)")
     ap.add_argument("--dry", action="store_true", help="validate but do not write the catalog")
     ap.add_argument(
@@ -263,6 +268,17 @@ def main() -> None:
     l10n = Path(args.l10n)
     en = json.loads((l10n / "en.json").read_text(encoding="utf-8"))
     keys = [k for k in en if not k.startswith("@")]
+    kept: dict[str, str] = {}
+    if args.keys:
+        wanted = [k.strip() for k in args.keys.split(",") if k.strip()]
+        unknown = [k for k in wanted if k not in keys]
+        if unknown:
+            sys.exit(f"Not in en.json: {unknown}")
+        path = l10n / f"{args.lang}.json"
+        if not path.exists():
+            sys.exit(f"{path} does not exist; translate the whole locale first (omit --keys).")
+        kept = {k: v for k, v in json.loads(path.read_text(encoding="utf-8")).items() if not k.startswith("@")}
+        keys = wanted
     if args.limit:
         keys = keys[: args.limit]
 
@@ -298,7 +314,7 @@ def main() -> None:
         sys.exit("Refusing to write catalog with validation errors. Fix and retry.")
 
     doc = {"@@locale": args.lang, "@@last_modified": datetime.now().strftime("%Y-%m-%d %H:%M:%S.%f")}
-    doc.update(out)
+    doc.update({**kept, **out})  # a replaced key keeps its place in the file
     (l10n / f"{args.lang}.json").write_text(
         json.dumps(doc, indent=4, ensure_ascii=False) + "\n", encoding="utf-8"
     )

@@ -1,6 +1,6 @@
 {
     "@@locale": "si",
-    "@@last_modified": "2026-08-05 12:22:23.886457",
+    "@@last_modified": "2026-12-24 09:59:33.100428",
     "accountDetails.title": "ඔබගේ ගිණුම සාදන්න",
     "accountDetails.heading": "ඔබගේ ගිණුම සාදන්න",
     "accountDetails.intro": "මෙය අත්‍යවශ්‍යයි. {{ server_name }} හි ඔබගේ ගිණුම සෑදීමට ඉදිරියට යන්න. ඔබට මෙය පසුව වෙනස් කළ නොහැක.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "ස්තූතියි",
     "authSuccess.mayClose": "ඔබට දැන් මෙම කවුළුව වසා යෙදුම වෙත ආපසු යා හැක",
     "registrationSuccess.title": "සත්‍යාපනය සාර්ථකයි",
-    "registrationSuccess.body": "සුභ පැතුම්! ඔබගේ විද්‍යුත් තැපෑල සත්‍යාපනය කර ඇත. පිවිසීමට කරුණාකර යෙදුම වෙත ආපසු යන්න!",
+    "registrationSuccess.body": "සුභ පැතුම්! ඔබගේ විද්‍යුත් තැපෑල තහවුරු කර ඇත. ඉදිරියට යාමට යෙදුම වෙත ආපසු යන්න.",
     "passwordResetConfirm.title": "මුරපදය යළි පිහිටුවීම තහවුරු කිරීම",
     "passwordResetConfirm.intro": "ඔබ <strong>ඔබගේ Pangea Chat ගිණුමේ මුරපදය යළි පිහිටුවීමට</strong> ඉල්ලා ඇත. මෙම ක්‍රියාව තහවුරු කිරීමට පහත සබැඳිය ක්ලික් කරන්න.",
     "passwordResetConfirm.disclaimer": "ඔබ මෙය කිරීමට අදහස් නොකළේ නම්, කරුණාකර මෙම පිටුව වසන්න, එවිට ඔබගේ මුරපදය වෙනස් නොවේ.",

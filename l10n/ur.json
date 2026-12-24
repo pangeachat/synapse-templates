@@ -1,6 +1,6 @@
 {
     "@@locale": "ur",
-    "@@last_modified": "2026-08-05 12:22:35.983900",
+    "@@last_modified": "2026-12-24 09:59:37.139838",
     "accountDetails.title": "اپنا اکاؤنٹ بنائیں",
     "accountDetails.heading": "اپنا اکاؤنٹ بنائیں",
     "accountDetails.intro": "یہ ضروری ہے۔ {{ server_name }} پر اپنا اکاؤنٹ بنانے کے لیے جاری رکھیں۔ آپ اسے بعد میں تبدیل نہیں کر سکتے۔",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "شکریہ",
     "authSuccess.mayClose": "اب آپ اس ونڈو کو بند کر کے ایپلیکیشن پر واپس جا سکتے ہیں۔",
     "registrationSuccess.title": "تصدیق کامیاب",
-    "registrationSuccess.body": "مبارک ہو! آپ کی ای میل کی تصدیق ہو گئی ہے۔ براہ کرم سائن ان کرنے کے لیے ایپ پر واپس جائیں!",
+    "registrationSuccess.body": "مبارک ہو! آپ کا ای میل تصدیق ہو گیا ہے۔ جاری رکھنے کے لیے ایپ پر واپس جائیں۔",
     "passwordResetConfirm.title": "پاس ورڈ ری سیٹ کی تصدیق",
     "passwordResetConfirm.intro": "آپ نے <strong>اپنے Pangea Chat اکاؤنٹ کا پاس ورڈ ری سیٹ کرنے</strong> کی درخواست کی ہے۔ اس کارروائی کی تصدیق کے لیے نیچے دیے گئے لنک پر کلک کریں۔",
     "passwordResetConfirm.disclaimer": "اگر آپ کا یہ مطلب نہیں تھا، تو براہ کرم یہ صفحہ بند کر دیں اور آپ کا پاس ورڈ تبدیل نہیں کیا جائے گا۔",

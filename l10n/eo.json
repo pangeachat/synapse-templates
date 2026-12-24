@@ -1,6 +1,6 @@
 {
     "@@locale": "eo",
-    "@@last_modified": "2026-08-05 12:21:45.964986",
+    "@@last_modified": "2026-12-24 09:59:13.562493",
     "accountDetails.title": "Krei vian konton",
     "accountDetails.heading": "Krei vian konton",
     "accountDetails.intro": "Ĉi tio estas deviga. Daŭrigu por krei vian konton ĉe {{ server_name }}. Vi ne povas ŝanĝi tion poste.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Dankon",
     "authSuccess.mayClose": "Vi nun povas fermi ĉi tiun fenestron kaj reveni al la aplikaĵo",
     "registrationSuccess.title": "Kontrolo Sukcesa",
-    "registrationSuccess.body": "Gratulon! Via retpoŝto estis kontrolita. Bonvolu reiri al la aplikaĵo por ensaluti!",
+    "registrationSuccess.body": "Gratulon! Via retpoŝto estas kontrolita. Reiru al la aplikaĵo por daŭrigi.",
     "passwordResetConfirm.title": "Konfirmo de rekomencigo de pasvorto",
     "passwordResetConfirm.intro": "Vi petis <strong>rekomencigi vian Pangea Chat kontan pasvorton</strong>. Klaku la suban ligilon por konfirmi ĉi tiun agon.",
     "passwordResetConfirm.disclaimer": "Se vi ne intencis fari tion, bonvolu fermi ĉi tiun paĝon kaj via pasvorto ne estos ŝanĝita.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "zu",
-    "@@last_modified": "2026-08-05 12:22:42.822608",
+    "@@last_modified": "2026-12-24 09:59:39.734215",
     "accountDetails.title": "Dala i-akhawunti yakho",
     "accountDetails.heading": "Dala i-akhawunti yakho",
     "accountDetails.intro": "Lokhu kuyadingeka. Qhubeka udale i-akhawunti yakho ku-{{ server_name }}. Ngeke ukwazi ukukushintsha lokhu kamuva.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Siyabonga",
     "authSuccess.mayClose": "Manje usungakwazi ukuvala leli windi bese ubuyela kuhlelo lokusebenza",
     "registrationSuccess.title": "Ukuqinisekisa Kuphumelele",
-    "registrationSuccess.body": "Halala! I-imeyili yakho isiqinisekisiwe. Sicela ubuyele kuhlelo lokusebenza ukuze ungene!",
+    "registrationSuccess.body": "Siyakuhalalisela! I-imeyili yakho isiqinisekisiwe. Buyela kuhlelo lokusebenza ukuze uqhubeke.",
     "passwordResetConfirm.title": "Ukuqinisekisa ukusetha kabusha iphasiwedi",
     "passwordResetConfirm.intro": "Ucele <strong>ukusetha kabusha iphasiwedi ye-akhawunti yakho ye-Pangea Chat</strong>. Chofoza isixhumanisi esingezansi ukuze uqinisekise lesi senzo.",
     "passwordResetConfirm.disclaimer": "Uma ubungahlosile ukwenza lokhu, sicela uvale leli khasi futhi iphasiwedi yakho ngeke ishintshwe.",

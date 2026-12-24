@@ -1,6 +1,6 @@
 {
     "@@locale": "hmn",
-    "@@last_modified": "2026-08-05 12:21:54.848769",
+    "@@last_modified": "2026-12-24 09:59:19.001485",
     "accountDetails.title": "Tsim koj tus account",
     "accountDetails.heading": "Tsim koj tus account",
     "accountDetails.intro": "Qhov no yog qhov yuav tsum tau ua. Mus tsim koj tus account ntawm {{ server_name }}. Koj tsis tuaj yeem hloov qhov no tom qab.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Ua tsaug",
     "authSuccess.mayClose": "Koj tuaj yeem kaw lub qhov rais no tam sim no thiab rov qab mus rau daim ntawv thov",
     "registrationSuccess.title": "Kev lees paub ua tiav",
-    "registrationSuccess.body": "Zoo siab! Koj tus email tau raug lees paub. Thov rov qab mus rau daim ntawv thov kom nkag mus!",
+    "registrationSuccess.body": "Zoo siab nrog koj! Koj tus email tau raug txheeb xyuas lawm. Rov qab mus rau hauv app kom mus ntxiv.",
     "passwordResetConfirm.title": "Kev lees paub rov pib dua tus password",
     "passwordResetConfirm.intro": "Koj tau thov kom <strong>rov pib dua koj tus password Pangea Chat account</strong>. Nyem qhov txuas hauv qab no kom lees paub qhov kev ua no.",
     "passwordResetConfirm.disclaimer": "Yog tias koj tsis tau txhais tias yuav ua qhov no, thov kaw nplooj ntawv no thiab koj tus password yuav tsis raug hloov.",

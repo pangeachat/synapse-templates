@@ -1,6 +1,6 @@
 {
     "@@locale": "ro",
-    "@@last_modified": "2026-08-05 12:22:20.741492",
+    "@@last_modified": "2026-12-24 09:59:31.218673",
     "accountDetails.title": "Creează-ți contul",
     "accountDetails.heading": "Creează-ți contul",
     "accountDetails.intro": "Acest lucru este obligatoriu. Continuă pentru a-ți crea contul pe {{ server_name }}. Nu vei putea schimba acest lucru mai târziu.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Mulțumim",
     "authSuccess.mayClose": "Poți închide acum această fereastră și te poți întoarce la aplicație.",
     "registrationSuccess.title": "Verificare reușită",
-    "registrationSuccess.body": "Felicitări! Adresa ta de e-mail a fost verificată. Te rugăm să te întorci la aplicație pentru a te conecta!",
+    "registrationSuccess.body": "Felicitări! Adresa ta de e-mail a fost verificată. Revino la aplicație pentru a continua.",
     "passwordResetConfirm.title": "Confirmare resetare parolă",
     "passwordResetConfirm.intro": "Ai solicitat <strong>resetarea parolei contului tău Pangea Chat</strong>. Fă clic pe linkul de mai jos pentru a confirma această acțiune.",
     "passwordResetConfirm.disclaimer": "Dacă nu ai intenționat să faci acest lucru, te rugăm să închizi această pagină și parola ta nu va fi modificată.",

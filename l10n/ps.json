@@ -1,6 +1,6 @@
 {
     "@@locale": "ps",
-    "@@last_modified": "2026-08-05 12:22:20.647596",
+    "@@last_modified": "2026-12-24 09:59:31.080687",
     "accountDetails.title": "خپل حساب جوړ کړئ",
     "accountDetails.heading": "خپل حساب جوړ کړئ",
     "accountDetails.intro": "دا اړین دی. په {{ server_name }} کې د خپل حساب جوړولو ته دوام ورکړئ. تاسو نشئ کولی دا وروسته بدل کړئ.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "مننه",
     "authSuccess.mayClose": "تاسو اوس کولی شئ دا کړکۍ وتړئ او غوښتنلیک ته بیرته راشئ",
     "registrationSuccess.title": "د تایید بریالیتوب",
-    "registrationSuccess.body": "مبارکۍ! ستاسو بریښنالیک تایید شوی. مهرباني وکړئ د ننوتلو لپاره اپلیکیشن ته بیرته لاړ شئ!",
+    "registrationSuccess.body": "مبارک شه! ستاسو بریښنالیک تایید شو. د دوام لپاره اپلیکیشن ته بیرته لاړ شئ.",
     "passwordResetConfirm.title": "د پټنوم بیا تنظیمولو تایید",
     "passwordResetConfirm.intro": "تاسو د <strong>خپل Pangea Chat حساب پټنوم بیا تنظیمولو</strong> غوښتنه کړې ده. د دې عمل تاییدولو لپاره لاندې لینک باندې کلیک وکړئ.",
     "passwordResetConfirm.disclaimer": "که تاسو دا کار نه وي کړی، مهرباني وکړئ دا پاڼه وتړئ او ستاسو پټنوم به بدل نشي.",

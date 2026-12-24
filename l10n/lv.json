@@ -1,6 +1,6 @@
 {
     "@@locale": "lv",
-    "@@last_modified": "2026-08-05 12:22:09.088854",
+    "@@last_modified": "2026-12-24 09:59:25.129903",
     "accountDetails.title": "Izveidot kontu",
     "accountDetails.heading": "Izveidot kontu",
     "accountDetails.intro": "Tas ir obligāti. Turpiniet, lai izveidotu savu kontu vietnē {{ server_name }}. Vēlāk to nevarēsiet mainīt.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Paldies",
     "authSuccess.mayClose": "Tagad varat aizvērt šo logu un atgriezties lietojumprogrammā",
     "registrationSuccess.title": "Verifikācija veiksmīga",
-    "registrationSuccess.body": "Apsveicam! Jūsu e-pasts ir verificēts. Lūdzu, atgriezieties lietotnē, lai pieteiktos!",
+    "registrationSuccess.body": "Apsveicam! Jūsu e-pasts ir verificēts. Atgriezieties lietotnē, lai turpinātu.",
     "passwordResetConfirm.title": "Paroles atiestatīšanas apstiprinājums",
     "passwordResetConfirm.intro": "Jūs esat pieprasījis <strong>atiestatīt savu Pangea Chat konta paroli</strong>. Noklikšķiniet uz tālāk esošās saites, lai apstiprinātu šo darbību.",
     "passwordResetConfirm.disclaimer": "Ja neplānojāt to darīt, lūdzu, aizveriet šo lapu, un jūsu parole netiks mainīta.",

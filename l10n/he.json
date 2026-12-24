@@ -1,6 +1,6 @@
 {
     "@@locale": "he",
-    "@@last_modified": "2026-08-05 12:21:52.859193",
+    "@@last_modified": "2026-12-24 09:59:18.721793",
     "accountDetails.title": "צור את חשבונך",
     "accountDetails.heading": "צור את חשבונך",
     "accountDetails.intro": "זה נדרש. המשך ליצירת חשבונך ב-{{ server_name }}. לא תוכל לשנות זאת מאוחר יותר.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "תודה",
     "authSuccess.mayClose": "כעת תוכל לסגור חלון זה ולחזור ליישום",
     "registrationSuccess.title": "אימות הצליח",
-    "registrationSuccess.body": "מזל טוב! הדוא\"ל שלך אומת. אנא חזור לאפליקציה כדי להיכנס!",
+    "registrationSuccess.body": "מזל טוב! האימייל שלך אומת. חזור לאפליקציה כדי להמשיך.",
     "passwordResetConfirm.title": "אישור איפוס סיסמה",
     "passwordResetConfirm.intro": "ביקשת <strong>לאפס את סיסמת חשבון Pangea Chat שלך</strong>. לחץ על הקישור למטה כדי לאשר פעולה זו.",
     "passwordResetConfirm.disclaimer": "אם לא התכוונת לעשות זאת, אנא סגור דף זה והסיסמה שלך לא תשתנה.",

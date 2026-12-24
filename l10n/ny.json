@@ -1,6 +1,6 @@
 {
     "@@locale": "ny",
-    "@@last_modified": "2026-08-05 12:22:19.998616",
+    "@@last_modified": "2026-12-24 09:59:30.691239",
     "accountDetails.title": "Pangani akaunti yanu",
     "accountDetails.heading": "Pangani akaunti yanu",
     "accountDetails.intro": "Izi ndizofunikira. Pitirizani kupanga akaunti yanu pa {{ server_name }}. Simungathe kusintha izi pambuyo pake.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Zikomo",
     "authSuccess.mayClose": "Mutha kutseka zenera ili ndikubwerera ku pulogalamu",
     "registrationSuccess.title": "Kutsimikizira Kwapambana",
-    "registrationSuccess.body": "Zabwino zonse! Imelo yanu yatsimikiziridwa. Chonde bwererani ku pulogalamu kuti mulowe!",
+    "registrationSuccess.body": "Zikomo kwambiri! Imelo yanu yatsimikiziridwa. Bwererani ku pulogalamu kuti mupitirize.",
     "passwordResetConfirm.title": "Kutsimikizira kukonzanso mawu achinsinsi",
     "passwordResetConfirm.intro": "Mwafunsa kuti <strong>mukonzenso mawu achinsinsi a akaunti yanu ya Pangea Chat</strong>. Dinani ulalo womwe uli pansipa kuti mutsimikizire izi.",
     "passwordResetConfirm.disclaimer": "Ngati simunafune kuchita izi, chonde tsekani tsambali ndipo mawu achinsinsi anu sadzasinthidwa.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "ja",
-    "@@last_modified": "2026-08-05 12:21:59.059124",
+    "@@last_modified": "2026-12-24 09:59:21.460260",
     "accountDetails.title": "アカウントを作成",
     "accountDetails.heading": "アカウントを作成",
     "accountDetails.intro": "これは必須です。{{ server_name }} でアカウントの作成を続行してください。これは後で変更できません。",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "ありがとうございます",
     "authSuccess.mayClose": "このウィンドウを閉じてアプリケーションに戻ることができます",
     "registrationSuccess.title": "認証成功",
-    "registrationSuccess.body": "おめでとうございます！メールアドレスが認証されました。アプリに戻ってサインインしてください！",
+    "registrationSuccess.body": "おめでとうございます！メールアドレスが確認されました。アプリに戻って続行してください。",
     "passwordResetConfirm.title": "パスワードリセットの確認",
     "passwordResetConfirm.intro": "<strong>Pangea Chat アカウントのパスワードをリセットする</strong>リクエストがありました。この操作を確認するには、以下のリンクをクリックしてください。",
     "passwordResetConfirm.disclaimer": "この操作を行うつもりがなかった場合は、このページを閉じてください。パスワードは変更されません。",

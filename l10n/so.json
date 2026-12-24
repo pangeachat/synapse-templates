@@ -1,6 +1,6 @@
 {
     "@@locale": "so",
-    "@@last_modified": "2026-08-05 12:22:29.191749",
+    "@@last_modified": "2026-12-24 09:59:34.067790",
     "accountDetails.title": "Abuur koontadaada",
     "accountDetails.heading": "Abuur koontadaada",
     "accountDetails.intro": "Tani waa qasab. Sii wad si aad u abuurto koontadaada {{ server_name }}. Tan dambe ma beddeli kartid.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Waad mahadsan tahay",
     "authSuccess.mayClose": "Hadda waxaad xidhi kartaa daaqaddan oo waxaad ku noqon kartaa codsiga",
     "registrationSuccess.title": "Xaqiijinta ayaa guulaysatay",
-    "registrationSuccess.body": "Hambalyo! Iimaylkaaga waa la xaqiijiyay. Fadlan ku noqo abka si aad u soo gasho!",
+    "registrationSuccess.body": "Hambalyo! Emailkaaga waa la xaqiijiyay. Ku noqo app-ka si aad u sii wadato.",
     "passwordResetConfirm.title": "Xaqiijinta dib u dejinta erayga sirta ah",
     "passwordResetConfirm.intro": "Waxaad codsatay inaad <strong>dib u dejiso erayga sirta ah ee koontadaada Pangea Chat</strong>. Guji xiriiriyaha hoose si aad u xaqiijiso falkan.",
     "passwordResetConfirm.disclaimer": "Haddii aadan ula jeedin inaad tan samayso, fadlan xidh boggan oo eraygaaga sirta ah lama beddeli doono.",

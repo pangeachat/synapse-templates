@@ -1,6 +1,6 @@
 {
     "@@locale": "lb",
-    "@@last_modified": "2026-08-05 12:22:08.109624",
+    "@@last_modified": "2026-12-24 09:59:24.433608",
     "accountDetails.title": "Äre Kont erstellen",
     "accountDetails.heading": "Äre Kont erstellen",
     "accountDetails.intro": "Dëst ass néideg. Fuert weider fir Äre Kont op {{ server_name }} ze erstellen. Dir kënnt dëst spéider net änneren.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Merci",
     "authSuccess.mayClose": "Dir kënnt dës Fënster elo zoumaachen an zréck an d'Applikatioun goen",
     "registrationSuccess.title": "Verifikatioun Erfolleg",
-    "registrationSuccess.body": "Gratulatioun! Är E-Mail gouf verifizéiert. Gitt w.e.g. zréck an d'App fir Iech unzemellen!",
+    "registrationSuccess.body": "Gratulatioun! Är E-Mail gouf verifizéiert. Gitt zeréck an d'App fir weiderzefueren.",
     "passwordResetConfirm.title": "Passwuert zrécksetzen Confirmatioun",
     "passwordResetConfirm.intro": "Dir hutt ugefrot fir <strong>Äert Pangea Chat Kont Passwuert zréckzesetzen</strong>. Klickt op de Link hei drënner fir dës Aktioun ze bestätegen.",
     "passwordResetConfirm.disclaimer": "Wann Dir dëst net maache wollt, maacht w.e.g. dës Säit zou an Äert Passwuert gëtt net geännert.",

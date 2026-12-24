@@ -1,6 +1,6 @@
 {
     "@@locale": "fy",
-    "@@last_modified": "2026-08-05 12:21:51.325639",
+    "@@last_modified": "2026-12-24 09:59:15.652397",
     "accountDetails.title": "Meitsje dyn akkount oan",
     "accountDetails.heading": "Meitsje dyn akkount oan",
     "accountDetails.intro": "Dit is ferplichte. Gean fierder om dyn akkount oan te meitsjen op {{ server_name }}. Dit kinst letter net mear feroarje.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Tankewol",
     "authSuccess.mayClose": "Jo kinne dit finster no slute en weromgean nei de applikaasje",
     "registrationSuccess.title": "Ferifikaasje Súkses",
-    "registrationSuccess.body": "Lokwinske! Dyn e-mail is ferifiearre. Gean asjebleaft werom nei de app om oan te melden!",
+    "registrationSuccess.body": "Lokwinske! Dyn e-mailadres is ferifiearre. Gean werom nei de app om fierder te gean.",
     "passwordResetConfirm.title": "Wachtwurd weromsette befêstiging",
     "passwordResetConfirm.intro": "Jo hawwe frege om <strong>it wachtwurd fan jo Pangea Chat-akkount werom te setten</strong>. Klik op de keppeling hjirûnder om dizze aksje te befêstigjen.",
     "passwordResetConfirm.disclaimer": "As jo dit net fan doel wiene, slút dan dizze side en jo wachtwurd wurdt net feroare.",

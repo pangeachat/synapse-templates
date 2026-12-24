@@ -1,6 +1,6 @@
 {
     "@@locale": "sd",
-    "@@last_modified": "2026-08-05 12:22:24.534238",
+    "@@last_modified": "2026-12-24 09:59:31.965349",
     "accountDetails.title": "پنهنجو اڪائونٽ ٺاهيو",
     "accountDetails.heading": "پنهنجو اڪائونٽ ٺاهيو",
     "accountDetails.intro": "هي ضروري آهي. {{ server_name }} تي پنهنجو اڪائونٽ ٺاهڻ لاءِ اڳتي وڌو. توهان هن کي بعد ۾ تبديل نٿا ڪري سگهو.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "مهرباني",
     "authSuccess.mayClose": "توهان هاڻي هي ونڊو بند ڪري سگهو ٿا ۽ ايپليڪيشن ڏانهن واپس وڃي سگهو ٿا",
     "registrationSuccess.title": "تصديق ڪامياب",
-    "registrationSuccess.body": "مبارڪون! توهان جي اي ميل جي تصديق ٿي وئي آهي. مهرباني ڪري سائن ان ٿيڻ لاءِ ايپ ڏانهن واپس وڃو!",
+    "registrationSuccess.body": "مبارڪون! توهان جي اي ميل جي تصديق ٿي وئي آهي. جاري رکڻ لاءِ ايپ ڏانهن واپس وڃو.",
     "passwordResetConfirm.title": "پاسورڊ ري سيٽ جي تصديق",
     "passwordResetConfirm.intro": "توهان پنهنجي <strong>Pangea Chat اڪائونٽ جو پاسورڊ ري سيٽ ڪرڻ</strong> جي درخواست ڪئي آهي. هن عمل جي تصديق ڪرڻ لاءِ هيٺ ڏنل لنڪ تي ڪلڪ ڪريو.",
     "passwordResetConfirm.disclaimer": "جيڪڏهن توهان جو اهو مطلب نه هو، ته مهرباني ڪري هي صفحو بند ڪريو ۽ توهان جو پاسورڊ تبديل نه ٿيندو.",

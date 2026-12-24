@@ -1,6 +1,6 @@
 {
     "@@locale": "cy",
-    "@@last_modified": "2026-08-05 12:21:45.335825",
+    "@@last_modified": "2026-12-24 09:59:12.570309",
     "accountDetails.title": "Creu eich cyfrif",
     "accountDetails.heading": "Creu eich cyfrif",
     "accountDetails.intro": "Mae hyn yn ofynnol. Parhewch i greu eich cyfrif ar {{ server_name }}. Ni allwch newid hyn yn ddiweddarach.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Diolch",
     "authSuccess.mayClose": "Gallwch nawr gau'r ffenestr hon a dychwelyd i'r cais",
     "registrationSuccess.title": "Dilysiad Llwyddiannus",
-    "registrationSuccess.body": "Llongyfarchiadau! Mae eich e-bost wedi'i ddilysu. Ewch yn ôl i'r ap i fewngofnodi!",
+    "registrationSuccess.body": "Llongyfarchiadau! Mae eich e-bost wedi'i ddilysu. Ewch yn ôl i'r ap i barhau.",
     "passwordResetConfirm.title": "Cadarnhad ailosod cyfrinair",
     "passwordResetConfirm.intro": "Rydych wedi gofyn i <strong>ailosod cyfrinair eich cyfrif Pangea Chat</strong>. Cliciwch y ddolen isod i gadarnhau'r weithred hon.",
     "passwordResetConfirm.disclaimer": "Os nad oeddech chi'n bwriadu gwneud hyn, caewch y dudalen hon ac ni fydd eich cyfrinair yn cael ei newid.",

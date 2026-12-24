@@ -11,13 +11,17 @@ the remediation for the blocking half of the l10n-sync CI gate. These catalogs
 are ~25 strings, so re-translating a whole locale is cheaper than the client's
 per-key top-up script and leaves the locale internally consistent.
 
+`--keys k1,k2` instead re-translates just those keys in every existing catalog --
+for when the English wording of a key changed and the rest of each locale should
+stay as it is.
+
 Design: .github/instructions/localization.instructions.md.
 
 Prereqs: Vertex auth as documented in translate_gemini.py. Run
 `uv run scripts/translate/emit_l10n.py` afterwards to regenerate the templates.
 
 Usage:
-  uv run scripts/translate/backfill_l10n.py [--refresh] [--workers 10] [--cms-url <url>]
+  uv run scripts/translate/backfill_l10n.py [--refresh | --keys k1,k2] [--workers 10] [--cms-url <url>]
 """
 
 # /// script
@@ -92,12 +96,14 @@ def missing_l1s(cms_url: str) -> list:
     return sorted(rows)
 
 
-def run_one(cn: tuple) -> str:
+def run_one(cn: tuple, keys: str = "") -> str:
     code, name = cn
     cmd = [sys.executable, str(HERE / "translate_gemini.py"),
            "--lang", code, "--l10n", str(L10N), "--no-provenance"]
     if name:
         cmd += ["--name", name]
+    if keys:
+        cmd += ["--keys", keys]
     r = subprocess.run(cmd, capture_output=True, text=True)
     (HERE / f".backfill_{code}.log").write_text(r.stdout + r.stderr)
     return f"{'OK' if r.returncode == 0 else 'FAIL'} {code} ({name or 'name from CMS'})"
@@ -107,14 +113,23 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--workers", type=int, default=10)
     ap.add_argument("--cms-url", default=DEFAULT_CMS)
-    ap.add_argument(
+    mode = ap.add_mutually_exclusive_group()
+    mode.add_argument(
         "--refresh", action="store_true",
         help="also re-translate existing catalogs that are missing an English key",
     )
+    mode.add_argument(
+        "--keys", default="",
+        help="re-translate only these comma-separated keys, in every existing catalog",
+    )
     args = ap.parse_args()
 
-    langs = missing_l1s(args.cms_url)
-    print(f"{len(langs)} L1 language(s) missing a catalog")
+    if args.keys:
+        langs = [(locale, None) for locale in sorted(existing_locales())]
+        print(f"re-translating {args.keys} in {len(langs)} existing catalog(s)")
+    else:
+        langs = missing_l1s(args.cms_url)
+        print(f"{len(langs)} L1 language(s) missing a catalog")
     if args.refresh:
         stale = [row for row in incomplete_locales() if row[0] not in {c for c, _ in langs}]
         print(f"{len(stale)} existing catalog(s) missing English key(s)")
@@ -126,7 +141,7 @@ def main() -> None:
 
     done, failed = 0, []
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:
-        for result in ex.map(run_one, langs):
+        for result in ex.map(lambda cn: run_one(cn, args.keys), langs):
             done += 1
             print(f"[{done}/{len(langs)}] {result}", flush=True)
             if result.startswith("FAIL"):
@@ -135,7 +150,10 @@ def main() -> None:
     # Provenance is recorded here, once: the workers run with --no-provenance
     # because parallel read-modify-write of one JSON file loses entries.
     wrote = sorted(existing_locales() & {c for c, _ in langs})
-    record_provenance(L10N, {c: sorted(english_keys() & set(
+    # With --keys, only those keys are fresh machine output; a hand-corrected
+    # value elsewhere in the catalog must not be re-marked as AI-translated.
+    fresh = {k.strip() for k in args.keys.split(",")} if args.keys else english_keys()
+    record_provenance(L10N, {c: sorted(fresh & set(
         json.loads((L10N / f"{c}.json").read_text(encoding="utf-8")))) for c in wrote})
 
     print(f"\n=== done. {len(failed)} failures ===")

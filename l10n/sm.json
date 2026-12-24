@@ -1,6 +1,6 @@
 {
     "@@locale": "sm",
-    "@@last_modified": "2026-08-05 12:22:29.055916",
+    "@@last_modified": "2026-12-24 09:59:33.430515",
     "accountDetails.title": "Fausia lau teugatupe",
     "accountDetails.heading": "Fausia lau teugatupe",
     "accountDetails.intro": "E mana'omia lea. Fa'aauau e fausia lau teugatupe i le {{ server_name }}. E le mafai ona e suia lea mulimuli ane.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Fa'afetai",
     "authSuccess.mayClose": "E mafai nei ona e tapunia lenei fa'amalama ma toe fo'i i le talosaga",
     "registrationSuccess.title": "Fa'amaoniga Manuia",
-    "registrationSuccess.body": "Fa'amalo! Ua fa'amaonia lau imeli. Fa'amolemole toe fo'i i le app e saini ai!",
+    "registrationSuccess.body": "Fa'amalo! Ua fa'amaonia lau imeli. Toe fo'i i le app e fa'aauau.",
     "passwordResetConfirm.title": "Fa'amaoniga toe setiina o le upu fa'alilolilo",
     "passwordResetConfirm.intro": "Ua e talosagaina e <strong>toe setiina lau upu fa'alilolilo o le Pangea Chat</strong>. Kiliki le so'oga i lalo e fa'amaonia ai lenei gaioiga.",
     "passwordResetConfirm.disclaimer": "Afai e te le'i mana'o e fai lea, fa'amolemole tapuni lenei itulau ma o le a le suia lau upu fa'alilolilo.",

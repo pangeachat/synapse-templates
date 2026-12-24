@@ -1,6 +1,6 @@
 {
     "@@locale": "la",
-    "@@last_modified": "2026-08-05 12:22:06.499868",
+    "@@last_modified": "2026-12-24 09:59:24.598439",
     "accountDetails.title": "Crea rationem tuam",
     "accountDetails.heading": "Crea rationem tuam",
     "accountDetails.intro": "Hoc necessarium est. Perge ad rationem tuam creandam in {{ server_name }}. Hoc postea mutare non potes.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Gratias tibi",
     "authSuccess.mayClose": "Nunc hanc fenestram claudere potes et ad applicationem redire",
     "registrationSuccess.title": "Verificatio Successus",
-    "registrationSuccess.body": "Gratulationes! Tua electronica verificata est. Quaeso redi ad app ut ineas!",
+    "registrationSuccess.body": "Gratulationes! Epistula tua electronica comprobata est. Redi ad app ut pergas.",
     "passwordResetConfirm.title": "Confirmatio tesserae reset",
     "passwordResetConfirm.intro": "Petivisti ut <strong>tesseram rationis tuae Pangea Chat reset</strong>. Preme nexum infra ut hanc actionem confirmes.",
     "passwordResetConfirm.disclaimer": "Si hoc facere non voluisti, quaeso hanc paginam claude et tessera tua non mutabitur.",

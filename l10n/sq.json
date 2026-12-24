@@ -1,6 +1,6 @@
 {
     "@@locale": "sq",
-    "@@last_modified": "2026-08-05 12:22:28.371560",
+    "@@last_modified": "2026-12-24 09:59:34.000491",
     "accountDetails.title": "Krijo llogarinë tënde",
     "accountDetails.heading": "Krijo llogarinë tënde",
     "accountDetails.intro": "Kjo është e detyrueshme. Vazhdo për të krijuar llogarinë tënde në {{ server_name }}. Nuk mund ta ndryshosh këtë më vonë.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Faleminderit",
     "authSuccess.mayClose": "Tani mund ta mbyllni këtë dritare dhe të ktheheni te aplikacioni",
     "registrationSuccess.title": "Verifikimi i suksesshëm",
-    "registrationSuccess.body": "Urime! Emaili juaj është verifikuar. Ju lutemi kthehuni te aplikacioni për t'u identifikuar!",
+    "registrationSuccess.body": "Urime! Email-i juaj është verifikuar. Kthehuni te aplikacioni për të vazhduar.",
     "passwordResetConfirm.title": "Konfirmimi i rivendosjes së fjalëkalimit",
     "passwordResetConfirm.intro": "Keni kërkuar të <strong>rivendosni fjalëkalimin e llogarisë tuaj në Pangea Chat</strong>. Klikoni lidhjen më poshtë për të konfirmuar këtë veprim.",
     "passwordResetConfirm.disclaimer": "Nëse nuk keni dashur ta bëni këtë, ju lutemi mbyllni këtë faqe dhe fjalëkalimi juaj nuk do të ndryshohet.",

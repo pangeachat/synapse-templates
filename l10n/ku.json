@@ -1,6 +1,6 @@
 {
     "@@locale": "ku",
-    "@@last_modified": "2026-08-05 12:22:08.310515",
+    "@@last_modified": "2026-12-24 09:59:24.376983",
     "accountDetails.title": "هەژماری خۆت دروست بکە",
     "accountDetails.heading": "هەژماری خۆت دروست بکە",
     "accountDetails.intro": "ئەمە پێویستە. بەردەوام بە بۆ دروستکردنی هەژمارەکەت لە {{ server_name }}. ناتوانیت دواتر ئەمە بگۆڕیت.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "سوپاس",
     "authSuccess.mayClose": "ئێستا دەتوانیت ئەم پەنجەرەیە دابخەیت و بگەڕێیتەوە بۆ ئەپڵیکەیشنەکە",
     "registrationSuccess.title": "پشتڕاستکردنەوە سەرکەوتوو بوو",
-    "registrationSuccess.body": "پیرۆزە! ئیمەیڵەکەت پشتڕاستکرایەوە. تکایە بگەڕێوە بۆ ئەپەکە بۆ چوونەژوورەوە!",
+    "registrationSuccess.body": "پیرۆزبایی! ئیمەیڵەکەت پشتڕاست کرایەوە. بگەڕێوە بۆ ئەپەکە بۆ بەردەوامبوون.",
     "passwordResetConfirm.title": "پشتڕاستکردنەوەی گۆڕینی وشەی نهێنی",
     "passwordResetConfirm.intro": "داوای <strong>گۆڕینی وشەی نهێنی هەژماری Pangea Chat</strong>ت کردووە. کلیک لە بەستەری خوارەوە بکە بۆ پشتڕاستکردنەوەی ئەم کردارە.",
     "passwordResetConfirm.disclaimer": "ئەگەر مەبەستت ئەمە نەبوو، تکایە ئەم لاپەڕەیە دابخە و وشەی نهێنییەکەت ناگۆڕدرێت.",

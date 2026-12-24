@@ -1,6 +1,6 @@
 {
     "@@locale": "haw",
-    "@@last_modified": "2026-08-05 12:21:54.355749",
+    "@@last_modified": "2026-12-24 09:59:18.567179",
     "accountDetails.title": "Hana i kāu moʻokāki",
     "accountDetails.heading": "Hana i kāu moʻokāki",
     "accountDetails.intro": "Pono kēia. E hoʻomau e hana i kāu moʻokāki ma {{ server_name }}. ʻAʻole hiki iā ʻoe ke hoʻololi i kēia ma hope.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Mahalo",
     "authSuccess.mayClose": "Hiki iā ʻoe ke pani i kēia puka aniani a hoʻi i ka polokalamu",
     "registrationSuccess.title": "Kūleʻa ka hōʻoia",
-    "registrationSuccess.body": "Hoʻomaikaʻi! Ua hōʻoia ʻia kāu leka uila. E ʻoluʻolu e hoʻi i ka polokalamu e ʻeʻe!",
+    "registrationSuccess.body": "Hoʻomaikaʻi! Ua hōʻoia ʻia kāu leka uila. E hoʻi i ka polokalamu e hoʻomau.",
     "passwordResetConfirm.title": "Hōʻoia hoʻihoʻi ʻōlelo huna",
     "passwordResetConfirm.intro": "Ua noi ʻoe e <strong>hoʻihoʻi i kāu ʻōlelo huna moʻokāki Pangea Chat</strong>. Kaomi i ka loulou ma lalo e hōʻoia i kēia hana.",
     "passwordResetConfirm.disclaimer": "Inā ʻaʻole ʻoe i manaʻo e hana i kēia, e ʻoluʻolu e pani i kēia ʻaoʻao a ʻaʻole e hoʻololi ʻia kāu ʻōlelo huna.",

@@ -1,6 +1,6 @@
 {
     "@@locale": "eu",
-    "@@last_modified": "2026-08-05 12:21:47.008965",
+    "@@last_modified": "2026-12-24 09:59:15.522546",
     "accountDetails.title": "Sortu zure kontua",
     "accountDetails.heading": "Sortu zure kontua",
     "accountDetails.intro": "Hau beharrezkoa da. Jarraitu zure kontua sortzeko {{ server_name }} zerbitzuan. Ezin duzu hau geroago aldatu.",
@@ -27,7 +27,7 @@
     "authSuccess.thankYou": "Eskerrik asko",
     "authSuccess.mayClose": "Orain leiho hau itxi eta aplikaziora itzul zaitezke",
     "registrationSuccess.title": "Egiaztapena arrakastatsua",
-    "registrationSuccess.body": "Zorionak! Zure posta elektronikoa egiaztatu da. Mesedez, itzuli aplikaziora saioa hasteko!",
+    "registrationSuccess.body": "Zorionak! Zure helbide elektronikoa egiaztatu da. Itzuli aplikaziora jarraitzeko.",
     "passwordResetConfirm.title": "Pasahitza berrezartzeko berrespena",
     "passwordResetConfirm.intro": "Zure Pangea Chat kontuaren pasahitza <strong>berrezartzeko eskatu duzu</strong>. Egin klik beheko estekan ekintza hau berresteko.",
     "passwordResetConfirm.disclaimer": "Hau egin nahi ez bazenuen, mesedez itxi orrialde hau eta zure pasahitza ez da aldatuko.",

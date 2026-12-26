@@ -10,15 +10,6 @@
     {% include "l10n_sso_error.js" without context %}
     window.PANGEA_L10N_TITLE = "ssoError.title";
 </script>
-{% if error == "unauthorised" %}
-<style type="text/css">
-    {% include "sso.css" without context %}
-
-    #error_code {
-        margin-top: 56px;
-    }
-</style>
-{% endif %}
 {% endblock %}
 
 {% block body %}
@@ -26,22 +17,18 @@
 {# If an error of unauthorised is returned it means we have actively rejected their login #}
 {% if error == "unauthorised" %}
         <header>
-            <p data-l10n="ssoError.unauthorised"></p>
+            <h1 data-l10n="ssoError.unauthorised"></h1>
         </header>
 {% else %}
         <header>
             <h1 data-l10n="ssoError.heading"></h1>
             <p>
-                <strong id="errormsg">{{ error_description }}</strong>
+                <strong id="errormsg" dir="auto">{{ error_description }}</strong>
             </p>
             <p data-l10n="ssoError.emailLinkHint"></p>
             <p data-l10n="ssoError.retryHint"></p>
-            <div id="error_code">
-                <p><strong data-l10n="ssoError.errorCodeLabel"></strong></p>
-                <p>{{ error }}</p>
-            </div>
+            <p class="fine-print"><strong data-l10n="ssoError.errorCodeLabel"></strong><br />{{ error }}</p>
         </header>
-        {% include "sso_footer.html" without context %}
 
         <script type="text/javascript">
             // Error handling to support Auth0 errors that we might get through a GET request

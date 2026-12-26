@@ -17,7 +17,8 @@
 {% endblock %}
 
 {% block body %}
-
+{% include "_success_check.html" without context %}
+<h1 data-l10n="registrationSuccess.title"></h1>
 <p data-l10n="registrationSuccess.body"></p>
 
 {% endblock %}

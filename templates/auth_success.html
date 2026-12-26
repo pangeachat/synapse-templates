@@ -4,7 +4,6 @@
 {% block title %}{% endblock %}
 
 {% block header %}
-<link rel="stylesheet" href="/_matrix/static/client/register/style.css">
 <script type="text/javascript">
     {% include "l10n_auth_success.js" without context %}
     window.PANGEA_L10N_TITLE = "authSuccess.title";
@@ -19,9 +18,8 @@ if (window.onAuthDone) {
 {% endblock %}
 
 {% block body %}
-<div>
-    <p data-l10n="authSuccess.thankYou"></p>
-    <p data-l10n="authSuccess.mayClose"></p>
-</div>
+{% include "_success_check.html" without context %}
+<h1 data-l10n="authSuccess.thankYou"></h1>
+<p data-l10n="authSuccess.mayClose"></p>
 
 {% endblock %}

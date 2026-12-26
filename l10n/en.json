@@ -25,10 +25,12 @@
     "authSuccess.title": "Success!",
     "authSuccess.thankYou": "Thank you",
     "authSuccess.mayClose": "You may now close this window and return to the application",
-    "registrationSuccess.title": "Verification Success",
-    "registrationSuccess.body": "Congratulations! Your email has been verified. Go back to the app to continue.",
-    "passwordResetConfirm.title": "Password reset confirmation",
-    "passwordResetConfirm.intro": "You have requested to <strong>reset your Pangea Chat account password</strong>. Click the link below to confirm this action.",
+    "registrationSuccess.title": "Email verified",
+    "registrationSuccess.body": "Go back to the app to continue.",
+    "passwordResetConfirm.title": "Reset your password",
+    "passwordResetConfirm.intro": "You have requested to <strong>reset your Pangea Chat account password</strong>. Click the button below to confirm this action.",
     "passwordResetConfirm.disclaimer": "If you did not mean to do this, please close this page and your password will not be changed.",
-    "passwordResetConfirm.submit": "Confirm changing my password"
+    "passwordResetConfirm.submit": "Confirm changing my password",
+    "passwordResetSuccess.title": "Email confirmed",
+    "passwordResetSuccess.body": "Go back to the app to finish changing your password."
 }

@@ -21,85 +21,63 @@
   window.PANGEA_L10N_TITLE = "accountDetails.title";
   window.PANGEA_L10N_VARS = { server_name: {{ server_name | tojson }} };
 </script>
-<script type="text/javascript">
-  let wasKeyboard = false;
-  document.addEventListener("mousedown", function() { wasKeyboard = false; });
-  document.addEventListener("keydown", function() { wasKeyboard = true; });
-  document.addEventListener("focusin", function() {
-    if (wasKeyboard) {
-      document.body.classList.add("keyboard-focus");
-    } else {
-      document.body.classList.remove("keyboard-focus");
-    }
-  });
-</script>
 <style type="text/css">
-  {% include "sso.css" without context %}
-
-  body.keyboard-focus :focus, body.keyboard-focus .username_input:focus-within {
-    outline: 3px solid #17191C;
-    outline-offset: 4px;
-  }
-
   .username_input {
     display: flex;
-    border: 2px solid #418DED;
-    border-radius: 8px;
-    padding: 12px;
-    position: relative;
-    margin: 16px 0;
     align-items: center;
-    font-size: 12px;
+    position: relative;
+    margin: 24px 0 8px;
+    padding: 14px;
+    border: 2px solid #5e3acf;
+    border-radius: 12px;
+    text-align: start;
+    /* A username reads left to right in every language. */
+    direction: ltr;
   }
 
-  .username_input.invalid {
-    border-color: #FE2928;
-  }
-
-  .username_input.invalid input, .username_input.invalid label {
-    color: #FE2928;
-  }
-
-  .username_input div, .username_input input {
-    line-height: 18px;
-    font-size: 14px;
+  .username_input:focus-within {
+    box-shadow: 0 0 0 3px #dbc9ff;
   }
 
   .username_input label {
     position: absolute;
-    top: -5px;
-    left: 14px;
-    font-size: 10px;
-    line-height: 10px;
-    background: white;
-    padding: 0 2px;
+    top: -9px;
+    left: 10px;
+    padding: 0 4px;
+    background: #fff;
+    color: #5e3acf;
+    font-size: 12px;
+    line-height: 16px;
   }
 
   .username_input input {
     flex: 1;
-    display: block;
     min-width: 0;
+    padding: 0;
     border: none;
+    outline: none;
+    background: none;
+    color: inherit;
+    /* 16px or more, or iOS zooms the page when the field is focused. */
+    font: inherit;
   }
 
-  /* only clear the outline if we know it will be shown on the parent div using :focus-within */
-  @supports selector(:focus-within) {
-    .username_input input {
-      outline: none !important;
-    }
+  .username_input .prefix,
+  .username_input .postfix {
+    color: #5b5b70;
   }
 
-  .username_input div {
-    color: #8D99A5;
+  .username_input.invalid {
+    border-color: #ba1a1a;
+  }
+
+  .username_input.invalid label {
+    color: #ba1a1a;
   }
 
   output {
-    padding: 0 14px;
     display: block;
-  }
-
-  output.error {
-    color: #FE2928;
+    font-size: 14px;
   }
 </style>
 {% endblock %}
@@ -130,7 +108,6 @@
     {% endfor %}
   </form>
 </main>
-{% include "sso_footer.html" without context %}
 <script type="text/javascript">
   {% include "sso_auth_account_details.js" without context %}
 </script>

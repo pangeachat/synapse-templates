@@ -23,7 +23,9 @@
 <body>
   <div class="page-card">
     <img class="page-logo" src="https://assets.pangea.chat/brand/Medium-Light-Horizontal-Logo.png" width="178" height="48" alt="Pangea Chat" />
-    {% block body %}{% endblock %}
+    <div class="page-body">
+      {% block body %}{% endblock %}
+    </div>
   </div>
 
   {# Synchronous and last in <body>: the elements exist, and their text is set

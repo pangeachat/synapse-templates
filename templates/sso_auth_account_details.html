@@ -19,7 +19,6 @@
 <script type="text/javascript">
   {% include "l10n_sso_auth_account_details.js" without context %}
   window.PANGEA_L10N_TITLE = "accountDetails.title";
-  window.PANGEA_L10N_VARS = { server_name: {{ server_name | tojson }} };
 </script>
 <style type="text/css">
   .username_input {
@@ -77,6 +76,8 @@
 
   output {
     display: block;
+    /* Room for two lines, so a message appearing does not move the button. */
+    min-height: 42px;
     font-size: 14px;
   }
 </style>

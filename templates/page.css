@@ -48,8 +48,21 @@ body::before {
   overflow-wrap: anywhere;
 }
 
+/* Spare height goes one part above the text and two below, which looks centred
+   under the logo. */
+.page-card::before,
+.page-card::after {
+  content: "";
+  order: 1;
+  flex-grow: 1;
+}
+
+.page-card::after {
+  flex-grow: 2;
+}
+
 .page-body {
-  margin: auto 0;
+  order: 1;
 }
 
 .page-logo {

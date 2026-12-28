@@ -42,6 +42,7 @@ PAGES = {
     "authSuccess": "l10n_auth_success.js",
     "registrationSuccess": "l10n_registration_success.js",
     "passwordResetConfirm": "l10n_password_reset_confirmation.js",
+    "passwordResetSuccess": "l10n_password_reset_success.js",
 }
 
 HEADER = """/*
